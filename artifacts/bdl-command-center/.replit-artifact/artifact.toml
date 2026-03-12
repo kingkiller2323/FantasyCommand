@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "BDL Command Center"
+version = "1.0.0"
+id = "artifacts/bdl-command-center"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22597
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/bdl-command-center run dev"
+
+[services.env]
+PORT = "22597"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/bdl-command-center", "run", "build"]
+publicDir = "artifacts/bdl-command-center/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
