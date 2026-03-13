@@ -1,56 +1,65 @@
 /**
- * ktcProvider.ts — KeepTradeCut market value provider (offensive/general).
+ * ktcProvider.ts — KTC market value provider.
  *
- * TO CONNECT A LIVE SOURCE:
- *   1. Set DATA_SOURCES.ktcMarketValues.url  (e.g. your KTC JSON export URL)
- *   2. Set DATA_SOURCES.ktcMarketValues.enabled = true
+ * In production this hits the backend GET /api/ktc-values endpoint,
+ * which serves data scraped by the server-side KTC scraper.
+ * The frontend never calls KTC directly — all scraping stays server-side.
  *
- * Expected input row shapes (normaliser handles any of these):
- *   A) { sleeperId, playerName, position, team, age, value, sfValue }
- *   B) { player_id, name, pos, team, age, value, sf_value }
- *   C) { id, playerName, position, team, age, value }
+ * Output shape:
+ *   { playerName, position, team, age, value, sfValue }
+ *   mapped to PlayerMarketValue with playerId = "sleeper:<id>" when
+ *   available, else "ktc:<normalized-name>-<pos>".
  *
- * Normalized output playerId = "sleeper:<sleeperId>" when a Sleeper ID is
- * present, else a stable name/position key.
- *
- * Do NOT put KTC page-scraping or HTML-parsing logic here — this module
- * only normalises whatever JSON your feed/export provides.
+ * Do NOT put KTC page-scraping logic here.
+ * Do NOT import IDP values here (IDP uses VORP from leagueContext.ts).
  */
 
-import DATA_SOURCES from "../../config/dataSources";
 import { normalizePosition, normalizePlayerName } from "../../utils/normalize";
 import type { FormatContext, PlayerMarketValue, ProviderResult } from "./types";
 
-function makePlayerId(raw: Record<string, unknown>): string {
-  const sid = raw.sleeperId ?? raw.player_id ?? raw.id;
-  if (sid) return `sleeper:${sid}`;
-  const name = String(raw.playerName ?? raw.name ?? "").trim();
-  const pos  = normalizePosition(String(raw.position ?? raw.pos ?? ""));
-  return `ktc:${normalizePlayerName(name)}-${pos.toLowerCase()}`;
+/** Shape returned by GET /api/ktc-values */
+interface KtcApiRecord {
+  playerName: string;
+  position:   string;
+  team:       string;
+  age:        number;
+  value:      number;
+  sfValue:    number;
 }
 
-function normaliseRow(raw: Record<string, unknown>): PlayerMarketValue | null {
-  try {
-    const name    = String(raw.playerName ?? raw.name ?? "").trim();
-    const pos     = normalizePosition(String(raw.position ?? raw.pos ?? ""));
-    const team    = String(raw.team ?? "").trim();
-    const age     = Number(raw.age ?? 0);
-    const value   = Number(raw.value ?? 0);
-    const sfValue = raw.sfValue !== undefined ? Number(raw.sfValue)
-                  : raw.sf_value !== undefined ? Number(raw.sf_value) : undefined;
+/** Resolve the backend API URL via Vite proxy (/api/*) */
+function apiUrl(): string {
+  // Vite proxy forwards /api/* to the Express server.
+  // In production, set VITE_API_BASE to the deployed backend URL.
+  const base = (typeof import.meta !== "undefined" && (import.meta as any).env?.VITE_API_BASE) || "";
+  return `${base}/api/ktc-values`;
+}
 
-    if (!name || !pos || value <= 0) return null;
+function toPlayerId(raw: KtcApiRecord): string {
+  const name = normalizePlayerName(raw.playerName);
+  const pos  = normalizePosition(raw.position).toLowerCase();
+  return `ktc:${name}-${pos}`;
+}
+
+function normaliseRecord(raw: KtcApiRecord, ctx: FormatContext): PlayerMarketValue | null {
+  try {
+    const name  = raw.playerName?.trim();
+    const pos   = normalizePosition(raw.position ?? "");
+    if (!name || !pos) return null;
+
+    const baseValue = ctx.superflex && raw.sfValue > 0 ? raw.sfValue : raw.value;
+    if (baseValue <= 0) return null;
 
     return {
-      playerId:    makePlayerId(raw),
+      playerId:    toPlayerId(raw),
       name,
       position:    pos,
-      team,
-      age,
-      marketValue: value,
-      sfValue,
+      team:        raw.team ?? "",
+      age:         raw.age ?? 0,
+      marketValue: raw.value,
+      sfValue:     raw.sfValue > 0 ? raw.sfValue : undefined,
       source:      "ktc",
-      format:      "dynasty_1qb",
+      format:      ctx.superflex ? "dynasty_sf" : "dynasty_1qb",
     };
   } catch {
     return null;
@@ -60,46 +69,48 @@ function normaliseRow(raw: Record<string, unknown>): PlayerMarketValue | null {
 export async function getMarketPlayerValues(
   ctx: FormatContext
 ): Promise<ProviderResult<PlayerMarketValue>> {
-  const cfg = DATA_SOURCES.ktcMarketValues;
-
-  if (!cfg.enabled || !cfg.url) {
-    return {
-      data:   [],
-      source: "ktc",
-      loaded: false,
-      error:
-        "KTC provider not configured. " +
-        "Set DATA_SOURCES.ktcMarketValues.url to your KTC JSON export and .enabled = true.",
-    };
-  }
-
   try {
-    const res  = await fetch(cfg.url, { headers: cfg.headers ?? {} });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const raw: unknown[] = await res.json();
+    const res = await fetch(apiUrl(), {
+      signal: AbortSignal.timeout(15_000),
+    });
 
-    const data: PlayerMarketValue[] = [];
-    const seen = new Set<string>();
-
-    for (const row of raw) {
-      const item = normaliseRow(row as Record<string, unknown>);
-      if (!item || seen.has(item.playerId)) continue;
-      seen.add(item.playerId);
-      // If superflex league, prefer sfValue as the primary marketValue
-      if (ctx.superflex && item.sfValue !== undefined) {
-        data.push({ ...item, marketValue: item.sfValue, format: "dynasty_sf" });
-      } else {
-        data.push(item);
-      }
+    if (!res.ok) {
+      return {
+        data:   [],
+        source: "ktc",
+        loaded: false,
+        error:  `Backend returned HTTP ${res.status} — scrape may be pending`,
+      };
     }
 
-    return { data, source: "ktc", loaded: true };
+    const json: { data?: KtcApiRecord[]; error?: string } = await res.json();
+
+    if (!json.data || json.data.length === 0) {
+      return {
+        data:   [],
+        source: "ktc",
+        loaded: false,
+        error:  json.error ?? "KTC data not yet available — scrape pending",
+      };
+    }
+
+    const players: PlayerMarketValue[] = [];
+    const seen = new Set<string>();
+
+    for (const raw of json.data) {
+      const item = normaliseRecord(raw, ctx);
+      if (!item || seen.has(item.playerId)) continue;
+      seen.add(item.playerId);
+      players.push(item);
+    }
+
+    return { data: players, source: "ktc", loaded: true };
   } catch (err: unknown) {
     return {
       data:   [],
       source: "ktc",
       loaded: false,
-      error: `KTC fetch failed: ${err instanceof Error ? err.message : String(err)}`,
+      error:  `KTC provider fetch failed: ${err instanceof Error ? err.message : String(err)}`,
     };
   }
 }
