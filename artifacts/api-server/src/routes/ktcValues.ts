@@ -1,38 +1,50 @@
 /**
  * GET /api/ktc-values
  *
- * Returns the latest KTC dynasty player values from disk.
- * If the last scrape failed, returns the previous successful result.
- * If no data exists yet, returns an empty array with a 503.
+ * Implements stale-while-revalidate:
+ *   - Fresh cache  → return immediately, stale=false
+ *   - Stale cache  → return immediately, stale=true, background refresh
+ *   - No cache     → blocking scrape, then return
+ *
+ * Response shape:
+ * {
+ *   "players": [...],
+ *   "meta": {
+ *     "lastUpdated": "<iso> | null",
+ *     "stale":       true | false,
+ *     "refreshing":  true | false
+ *   }
+ * }
  */
 
-import { Router }       from "express";
-import { readKtcValues } from "../lib/ktcScraper.js";
+import { Router } from "express";
+import { getKtcData } from "../lib/ktcCache.js";
 
 const router = Router();
 
 router.get("/ktc-values", async (_req, res) => {
   try {
-    const players = await readKtcValues();
+    const result = await getKtcData();
 
-    if (players.length === 0) {
-      res.status(503).json({
-        error: "KTC data not yet available — scrape pending or failed",
-        data: [],
-      });
-      return;
-    }
+    const body: Record<string, unknown> = {
+      players: result.players,
+      meta: {
+        lastUpdated: result.lastUpdated,
+        stale:       result.stale,
+        refreshing:  result.refreshing,
+      },
+    };
 
-    res.json({
-      data:       players,
-      count:      players.length,
-      source:     "ktc",
-      format:     "dynasty",
-      servedAt:   new Date().toISOString(),
-    });
+    if (result.error) body.error = result.error;
+
+    res.status(result.status).json(body);
   } catch (err) {
     console.error("[/api/ktc-values]", err);
-    res.status(500).json({ error: "Internal server error", data: [] });
+    res.status(500).json({
+      players: [],
+      meta: { lastUpdated: null, stale: true, refreshing: false },
+      error: "Internal server error",
+    });
   }
 });
 

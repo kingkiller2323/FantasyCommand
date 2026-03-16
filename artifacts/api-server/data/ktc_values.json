@@ -1,1 +1,3714 @@
-[]
+[
+  {
+    "playerName": "Bijan Robinson",
+    "position": "RB",
+    "team": "ATL",
+    "age": 24.1,
+    "value": 9999,
+    "sfValue": 9999
+  },
+  {
+    "playerName": "Josh Allen",
+    "position": "QB",
+    "team": "BUF",
+    "age": 29.8,
+    "value": 7648,
+    "sfValue": 9994
+  },
+  {
+    "playerName": "Ja'Marr Chase",
+    "position": "WR",
+    "team": "CIN",
+    "age": 26,
+    "value": 9984,
+    "sfValue": 9790
+  },
+  {
+    "playerName": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "team": "SEA",
+    "age": 24.1,
+    "value": 9965,
+    "sfValue": 9769
+  },
+  {
+    "playerName": "Jahmyr Gibbs",
+    "position": "RB",
+    "team": "DET",
+    "age": 24,
+    "value": 9991,
+    "sfValue": 9675
+  },
+  {
+    "playerName": "Puka Nacua",
+    "position": "WR",
+    "team": "LAR",
+    "age": 24.8,
+    "value": 9648,
+    "sfValue": 9427
+  },
+  {
+    "playerName": "Drake Maye",
+    "position": "QB",
+    "team": "NEP",
+    "age": 23.5,
+    "value": 6709,
+    "sfValue": 9348
+  },
+  {
+    "playerName": "Malik Nabers",
+    "position": "WR",
+    "team": "NYG",
+    "age": 22.6,
+    "value": 8015,
+    "sfValue": 7739
+  },
+  {
+    "playerName": "Brock Bowers",
+    "position": "TE",
+    "team": "LVR",
+    "age": 23.2,
+    "value": 7965,
+    "sfValue": 7727
+  },
+  {
+    "playerName": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "age": 24.3,
+    "value": 5579,
+    "sfValue": 7721
+  },
+  {
+    "playerName": "Jayden Daniels",
+    "position": "QB",
+    "team": "WAS",
+    "age": 25.2,
+    "value": 6245,
+    "sfValue": 7653
+  },
+  {
+    "playerName": "Lamar Jackson",
+    "position": "QB",
+    "team": "BAL",
+    "age": 29.2,
+    "value": 6302,
+    "sfValue": 7651
+  },
+  {
+    "playerName": "Amon-Ra St. Brown",
+    "position": "WR",
+    "team": "DET",
+    "age": 26.4,
+    "value": 7885,
+    "sfValue": 7639
+  },
+  {
+    "playerName": "Justin Jefferson",
+    "position": "WR",
+    "team": "MIN",
+    "age": 26.8,
+    "value": 7883,
+    "sfValue": 7623
+  },
+  {
+    "playerName": "Trey McBride",
+    "position": "TE",
+    "team": "ARI",
+    "age": 26.3,
+    "value": 7964,
+    "sfValue": 7535
+  },
+  {
+    "playerName": "CeeDee Lamb",
+    "position": "WR",
+    "team": "DAL",
+    "age": 26.9,
+    "value": 7907,
+    "sfValue": 7458
+  },
+  {
+    "playerName": "Ashton Jeanty",
+    "position": "RB",
+    "team": "LVR",
+    "age": 22.3,
+    "value": 7867,
+    "sfValue": 7451
+  },
+  {
+    "playerName": "Joe Burrow",
+    "position": "QB",
+    "team": "CIN",
+    "age": 29.3,
+    "value": 5669,
+    "sfValue": 7324
+  },
+  {
+    "playerName": "Jeremiyah Love",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 7657,
+    "sfValue": 7277
+  },
+  {
+    "playerName": "Drake London",
+    "position": "WR",
+    "team": "ATL",
+    "age": 24.6,
+    "value": 7371,
+    "sfValue": 6863
+  },
+  {
+    "playerName": "De'Von Achane",
+    "position": "RB",
+    "team": "MIA",
+    "age": 24.4,
+    "value": 7425,
+    "sfValue": 6858
+  },
+  {
+    "playerName": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "age": 28,
+    "value": 5355,
+    "sfValue": 6834
+  },
+  {
+    "playerName": "Patrick Mahomes",
+    "position": "QB",
+    "team": "KCC",
+    "age": 30.5,
+    "value": 5495,
+    "sfValue": 6754
+  },
+  {
+    "playerName": "Omarion Hampton",
+    "position": "RB",
+    "team": "LAC",
+    "age": 23,
+    "value": 7325,
+    "sfValue": 6733
+  },
+  {
+    "playerName": "Tetairoa McMillan",
+    "position": "WR",
+    "team": "CAR",
+    "age": 22.9,
+    "value": 7218,
+    "sfValue": 6714
+  },
+  {
+    "playerName": "Jaxson Dart",
+    "position": "QB",
+    "team": "NYG",
+    "age": 22.8,
+    "value": 5482,
+    "sfValue": 6594
+  },
+  {
+    "playerName": "Jalen Hurts",
+    "position": "QB",
+    "team": "PHI",
+    "age": 27.6,
+    "value": 5484,
+    "sfValue": 6302
+  },
+  {
+    "playerName": "Trevor Lawrence",
+    "position": "QB",
+    "team": "JAC",
+    "age": 26.4,
+    "value": 4675,
+    "sfValue": 6298
+  },
+  {
+    "playerName": "George Pickens",
+    "position": "WR",
+    "team": "DAL",
+    "age": 25,
+    "value": 6762,
+    "sfValue": 6115
+  },
+  {
+    "playerName": "Emeka Egbuka",
+    "position": "WR",
+    "team": "TBB",
+    "age": 23.4,
+    "value": 6801,
+    "sfValue": 6099
+  },
+  {
+    "playerName": "Colston Loveland",
+    "position": "TE",
+    "team": "CHI",
+    "age": 21.9,
+    "value": 6653,
+    "sfValue": 6050
+  },
+  {
+    "playerName": "James Cook",
+    "position": "RB",
+    "team": "BUF",
+    "age": 26.5,
+    "value": 6849,
+    "sfValue": 6044
+  },
+  {
+    "playerName": "Jonathan Taylor",
+    "position": "RB",
+    "team": "IND",
+    "age": 27.2,
+    "value": 6813,
+    "sfValue": 6024
+  },
+  {
+    "playerName": "Bo Nix",
+    "position": "QB",
+    "team": "DEN",
+    "age": 26,
+    "value": 5010,
+    "sfValue": 6019
+  },
+  {
+    "playerName": "Brock Purdy",
+    "position": "QB",
+    "team": "SFO",
+    "age": 26.2,
+    "value": 4610,
+    "sfValue": 5987
+  },
+  {
+    "playerName": "Garrett Wilson",
+    "position": "WR",
+    "team": "NYJ",
+    "age": 25.6,
+    "value": 6539,
+    "sfValue": 5896
+  },
+  {
+    "playerName": "Nico Collins",
+    "position": "WR",
+    "team": "HOU",
+    "age": 27,
+    "value": 6492,
+    "sfValue": 5866
+  },
+  {
+    "playerName": "Kenneth Walker III",
+    "position": "RB",
+    "team": "KCC",
+    "age": 25.4,
+    "value": 6612,
+    "sfValue": 5796
+  },
+  {
+    "playerName": "Jordan Love",
+    "position": "QB",
+    "team": "GBP",
+    "age": 27.4,
+    "value": 4556,
+    "sfValue": 5705
+  },
+  {
+    "playerName": "Tyler Warren",
+    "position": "TE",
+    "team": "IND",
+    "age": 23.8,
+    "value": 6334,
+    "sfValue": 5699
+  },
+  {
+    "playerName": "Fernando Mendoza",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 4881,
+    "sfValue": 5636
+  },
+  {
+    "playerName": "Chris Olave",
+    "position": "WR",
+    "team": "NOS",
+    "age": 25.7,
+    "value": 6419,
+    "sfValue": 5631
+  },
+  {
+    "playerName": "Rome Odunze",
+    "position": "WR",
+    "team": "CHI",
+    "age": 23.8,
+    "value": 6297,
+    "sfValue": 5521
+  },
+  {
+    "playerName": "TreVeyon Henderson",
+    "position": "RB",
+    "team": "NEP",
+    "age": 23.4,
+    "value": 6273,
+    "sfValue": 5510
+  },
+  {
+    "playerName": "Quinshon Judkins",
+    "position": "RB",
+    "team": "CLE",
+    "age": 22.4,
+    "value": 6260,
+    "sfValue": 5392
+  },
+  {
+    "playerName": "Ladd McConkey",
+    "position": "WR",
+    "team": "LAC",
+    "age": 24.4,
+    "value": 6200,
+    "sfValue": 5384
+  },
+  {
+    "playerName": "Breece Hall",
+    "position": "RB",
+    "team": "NYJ",
+    "age": 24.8,
+    "value": 6278,
+    "sfValue": 5376
+  },
+  {
+    "playerName": "Luther Burden",
+    "position": "WR",
+    "team": "CHI",
+    "age": 22.2,
+    "value": 6197,
+    "sfValue": 5349
+  },
+  {
+    "playerName": "Carnell Tate",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 6064,
+    "sfValue": 5220
+  },
+  {
+    "playerName": "Bucky Irving",
+    "position": "RB",
+    "team": "TBB",
+    "age": 23.6,
+    "value": 6061,
+    "sfValue": 5188
+  },
+  {
+    "playerName": "Cam Ward",
+    "position": "QB",
+    "team": "TEN",
+    "age": 23.8,
+    "value": 3971,
+    "sfValue": 5075
+  },
+  {
+    "playerName": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SFO",
+    "age": 29.8,
+    "value": 5883,
+    "sfValue": 5056
+  },
+  {
+    "playerName": "Dak Prescott",
+    "position": "QB",
+    "team": "DAL",
+    "age": 32.6,
+    "value": 4425,
+    "sfValue": 5018
+  },
+  {
+    "playerName": "Makai Lemon",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 5739,
+    "sfValue": 5014
+  },
+  {
+    "playerName": "Marvin Harrison Jr.",
+    "position": "WR",
+    "team": "ARI",
+    "age": 23.6,
+    "value": 5771,
+    "sfValue": 5005
+  },
+  {
+    "playerName": "Kyren Williams",
+    "position": "RB",
+    "team": "LAR",
+    "age": 25.6,
+    "value": 5736,
+    "sfValue": 4921
+  },
+  {
+    "playerName": "Tee Higgins",
+    "position": "WR",
+    "team": "CIN",
+    "age": 27.2,
+    "value": 5653,
+    "sfValue": 4918
+  },
+  {
+    "playerName": "Brian Thomas Jr.",
+    "position": "WR",
+    "team": "JAC",
+    "age": 23.4,
+    "value": 5714,
+    "sfValue": 4918
+  },
+  {
+    "playerName": "Saquon Barkley",
+    "position": "RB",
+    "team": "PHI",
+    "age": 29.1,
+    "value": 5670,
+    "sfValue": 4901
+  },
+  {
+    "playerName": "Tucker Kraft",
+    "position": "TE",
+    "team": "GBP",
+    "age": 25.4,
+    "value": 5554,
+    "sfValue": 4899
+  },
+  {
+    "playerName": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "age": 27.3,
+    "value": 5594,
+    "sfValue": 4894
+  },
+  {
+    "playerName": "Harold Fannin",
+    "position": "TE",
+    "team": "CLE",
+    "age": 21.6,
+    "value": 5548,
+    "sfValue": 4893
+  },
+  {
+    "playerName": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "age": 26,
+    "value": 5702,
+    "sfValue": 4883
+  },
+  {
+    "playerName": "A.J. Brown",
+    "position": "WR",
+    "team": "PHI",
+    "age": 28.7,
+    "value": 5568,
+    "sfValue": 4833
+  },
+  {
+    "playerName": "C.J. Stroud",
+    "position": "QB",
+    "team": "HOU",
+    "age": 24.4,
+    "value": 4036,
+    "sfValue": 4833
+  },
+  {
+    "playerName": "Rashee Rice",
+    "position": "WR",
+    "team": "KCC",
+    "age": 25.9,
+    "value": 5613,
+    "sfValue": 4830
+  },
+  {
+    "playerName": "Baker Mayfield",
+    "position": "QB",
+    "team": "TBB",
+    "age": 30.9,
+    "value": 4282,
+    "sfValue": 4825
+  },
+  {
+    "playerName": "Sam Darnold",
+    "position": "QB",
+    "team": "SEA",
+    "age": 28.8,
+    "value": 3907,
+    "sfValue": 4782
+  },
+  {
+    "playerName": "Jordyn Tyson",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 5516,
+    "sfValue": 4773
+  },
+  {
+    "playerName": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "age": 25,
+    "value": 5483,
+    "sfValue": 4762
+  },
+  {
+    "playerName": "Travis Etienne",
+    "position": "RB",
+    "team": "NOS",
+    "age": 27.1,
+    "value": 5521,
+    "sfValue": 4688
+  },
+  {
+    "playerName": "Zay Flowers",
+    "position": "WR",
+    "team": "BAL",
+    "age": 25.5,
+    "value": 5523,
+    "sfValue": 4677
+  },
+  {
+    "playerName": "Tyler Shough",
+    "position": "QB",
+    "team": "NOS",
+    "age": 26.5,
+    "value": 2894,
+    "sfValue": 4631
+  },
+  {
+    "playerName": "Jaylen Waddle",
+    "position": "WR",
+    "team": "MIA",
+    "age": 27.3,
+    "value": 5412,
+    "sfValue": 4617
+  },
+  {
+    "playerName": "Javonte Williams",
+    "position": "RB",
+    "team": "DAL",
+    "age": 25.9,
+    "value": 5493,
+    "sfValue": 4602
+  },
+  {
+    "playerName": "Jared Goff",
+    "position": "QB",
+    "team": "DET",
+    "age": 31.4,
+    "value": 3804,
+    "sfValue": 4588
+  },
+  {
+    "playerName": "Josh Jacobs",
+    "position": "RB",
+    "team": "GBP",
+    "age": 28.1,
+    "value": 5379,
+    "sfValue": 4545
+  },
+  {
+    "playerName": "Sam LaPorta",
+    "position": "TE",
+    "team": "DET",
+    "age": 25.2,
+    "value": 5263,
+    "sfValue": 4524
+  },
+  {
+    "playerName": "Kyle Pitts",
+    "position": "TE",
+    "team": "ATL",
+    "age": 25.4,
+    "value": 5263,
+    "sfValue": 4511
+  },
+  {
+    "playerName": "Malik Willis",
+    "position": "QB",
+    "team": "MIA",
+    "age": 26.8,
+    "value": 2259,
+    "sfValue": 4499
+  },
+  {
+    "playerName": "Cam Skattebo",
+    "position": "RB",
+    "team": "NYG",
+    "age": 24.1,
+    "value": 5370,
+    "sfValue": 4479
+  },
+  {
+    "playerName": "Alec Pierce",
+    "position": "WR",
+    "team": "IND",
+    "age": 25.9,
+    "value": 5215,
+    "sfValue": 4469
+  },
+  {
+    "playerName": "Bryce Young",
+    "position": "QB",
+    "team": "CAR",
+    "age": 24.6,
+    "value": 3541,
+    "sfValue": 4406
+  },
+  {
+    "playerName": "Kenyon Sadiq",
+    "position": "TE",
+    "team": "FA",
+    "age": -1,
+    "value": 5125,
+    "sfValue": 4246
+  },
+  {
+    "playerName": "Daniel Jones",
+    "position": "QB",
+    "team": "IND",
+    "age": 28.8,
+    "value": 3517,
+    "sfValue": 4203
+  },
+  {
+    "playerName": "Kyler Murray",
+    "position": "QB",
+    "team": "MIN",
+    "age": 28.6,
+    "value": 3484,
+    "sfValue": 4130
+  },
+  {
+    "playerName": "Bhayshul Tuten",
+    "position": "RB",
+    "team": "JAC",
+    "age": 23.1,
+    "value": 4958,
+    "sfValue": 4058
+  },
+  {
+    "playerName": "D.J. Moore",
+    "position": "WR",
+    "team": "BUF",
+    "age": 28.9,
+    "value": 4945,
+    "sfValue": 3967
+  },
+  {
+    "playerName": "Jordan Addison",
+    "position": "WR",
+    "team": "MIN",
+    "age": 24.1,
+    "value": 4855,
+    "sfValue": 3918
+  },
+  {
+    "playerName": "Oronde Gadsden",
+    "position": "TE",
+    "team": "LAC",
+    "age": 22.7,
+    "value": 4724,
+    "sfValue": 3913
+  },
+  {
+    "playerName": "RJ Harvey",
+    "position": "RB",
+    "team": "DEN",
+    "age": 25.1,
+    "value": 4837,
+    "sfValue": 3912
+  },
+  {
+    "playerName": "Michael Wilson",
+    "position": "WR",
+    "team": "ARI",
+    "age": 26,
+    "value": 4611,
+    "sfValue": 3777
+  },
+  {
+    "playerName": "Wan'Dale Robinson",
+    "position": "WR",
+    "team": "TEN",
+    "age": 25.2,
+    "value": 4730,
+    "sfValue": 3773
+  },
+  {
+    "playerName": "Romeo Doubs",
+    "position": "WR",
+    "team": "NEP",
+    "age": 25.9,
+    "value": 4554,
+    "sfValue": 3761
+  },
+  {
+    "playerName": "Derrick Henry",
+    "position": "RB",
+    "team": "BAL",
+    "age": 32.2,
+    "value": 4771,
+    "sfValue": 3760
+  },
+  {
+    "playerName": "Zach Charbonnet",
+    "position": "RB",
+    "team": "SEA",
+    "age": 25.2,
+    "value": 4748,
+    "sfValue": 3746
+  },
+  {
+    "playerName": "DK Metcalf",
+    "position": "WR",
+    "team": "PIT",
+    "age": 28.2,
+    "value": 4587,
+    "sfValue": 3725
+  },
+  {
+    "playerName": "KC Concepcion",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 4576,
+    "sfValue": 3708
+  },
+  {
+    "playerName": "Christian Watson",
+    "position": "WR",
+    "team": "GBP",
+    "age": 26.8,
+    "value": 4554,
+    "sfValue": 3692
+  },
+  {
+    "playerName": "Travis Hunter",
+    "position": "WR",
+    "team": "JAC",
+    "age": 22.8,
+    "value": 4528,
+    "sfValue": 3661
+  },
+  {
+    "playerName": "Ricky Pearsall",
+    "position": "WR",
+    "team": "SFO",
+    "age": 25.5,
+    "value": 4503,
+    "sfValue": 3640
+  },
+  {
+    "playerName": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
+    "age": 38.1,
+    "value": 3406,
+    "sfValue": 3614
+  },
+  {
+    "playerName": "Kyle Monangai",
+    "position": "RB",
+    "team": "CHI",
+    "age": 23.8,
+    "value": 4524,
+    "sfValue": 3614
+  },
+  {
+    "playerName": "Parker Washington",
+    "position": "WR",
+    "team": "JAC",
+    "age": 24,
+    "value": 4443,
+    "sfValue": 3613
+  },
+  {
+    "playerName": "Matthew Golden",
+    "position": "WR",
+    "team": "GBP",
+    "age": 22.6,
+    "value": 4451,
+    "sfValue": 3611
+  },
+  {
+    "playerName": "Michael Pittman",
+    "position": "WR",
+    "team": "PIT",
+    "age": 28.4,
+    "value": 4396,
+    "sfValue": 3610
+  },
+  {
+    "playerName": "Tyler Allgeier",
+    "position": "RB",
+    "team": "ARI",
+    "age": 25.9,
+    "value": 4440,
+    "sfValue": 3609
+  },
+  {
+    "playerName": "Davante Adams",
+    "position": "WR",
+    "team": "LAR",
+    "age": 33.2,
+    "value": 4419,
+    "sfValue": 3567
+  },
+  {
+    "playerName": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "age": 25.9,
+    "value": 4350,
+    "sfValue": 3541
+  },
+  {
+    "playerName": "Jayden Higgins",
+    "position": "WR",
+    "team": "HOU",
+    "age": 23.2,
+    "value": 4400,
+    "sfValue": 3534
+  },
+  {
+    "playerName": "D'Andre Swift",
+    "position": "RB",
+    "team": "CHI",
+    "age": 27.2,
+    "value": 4425,
+    "sfValue": 3525
+  },
+  {
+    "playerName": "David Montgomery",
+    "position": "RB",
+    "team": "HOU",
+    "age": 28.8,
+    "value": 4330,
+    "sfValue": 3473
+  },
+  {
+    "playerName": "Xavier Worthy",
+    "position": "WR",
+    "team": "KCC",
+    "age": 22.9,
+    "value": 4183,
+    "sfValue": 3406
+  },
+  {
+    "playerName": "Josh Downs",
+    "position": "WR",
+    "team": "IND",
+    "age": 24.6,
+    "value": 4141,
+    "sfValue": 3387
+  },
+  {
+    "playerName": "Terry McLaurin",
+    "position": "WR",
+    "team": "WAS",
+    "age": 30.5,
+    "value": 4179,
+    "sfValue": 3367
+  },
+  {
+    "playerName": "Mike Evans",
+    "position": "WR",
+    "team": "SFO",
+    "age": 32.6,
+    "value": 4048,
+    "sfValue": 3357
+  },
+  {
+    "playerName": "Jakobi Meyers",
+    "position": "WR",
+    "team": "JAC",
+    "age": 29.4,
+    "value": 4164,
+    "sfValue": 3356
+  },
+  {
+    "playerName": "Dalton Kincaid",
+    "position": "TE",
+    "team": "BUF",
+    "age": 26.4,
+    "value": 4104,
+    "sfValue": 3354
+  },
+  {
+    "playerName": "Jake Ferguson",
+    "position": "TE",
+    "team": "DAL",
+    "age": 27.2,
+    "value": 4096,
+    "sfValue": 3353
+  },
+  {
+    "playerName": "Quentin Johnston",
+    "position": "WR",
+    "team": "LAC",
+    "age": 24.5,
+    "value": 4100,
+    "sfValue": 3350
+  },
+  {
+    "playerName": "Chuba Hubbard",
+    "position": "RB",
+    "team": "CAR",
+    "age": 26.8,
+    "value": 4054,
+    "sfValue": 3327
+  },
+  {
+    "playerName": "Jayden Reed",
+    "position": "WR",
+    "team": "GBP",
+    "age": 25.9,
+    "value": 4050,
+    "sfValue": 3313
+  },
+  {
+    "playerName": "Rico Dowdle",
+    "position": "RB",
+    "team": "PIT",
+    "age": 27.8,
+    "value": 3996,
+    "sfValue": 3306
+  },
+  {
+    "playerName": "Blake Corum",
+    "position": "RB",
+    "team": "LAR",
+    "age": 25.3,
+    "value": 4080,
+    "sfValue": 3297
+  },
+  {
+    "playerName": "Courtland Sutton",
+    "position": "WR",
+    "team": "DEN",
+    "age": 30.4,
+    "value": 4033,
+    "sfValue": 3296
+  },
+  {
+    "playerName": "George Kittle",
+    "position": "TE",
+    "team": "SFO",
+    "age": 32.4,
+    "value": 3985,
+    "sfValue": 3292
+  },
+  {
+    "playerName": "Denzel Boston",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 4132,
+    "sfValue": 3273
+  },
+  {
+    "playerName": "Jaylen Warren",
+    "position": "RB",
+    "team": "PIT",
+    "age": 27.4,
+    "value": 4083,
+    "sfValue": 3242
+  },
+  {
+    "playerName": "Omar Cooper Jr.",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 3956,
+    "sfValue": 3190
+  },
+  {
+    "playerName": "Brenton Strange",
+    "position": "TE",
+    "team": "JAC",
+    "age": 25.2,
+    "value": 3815,
+    "sfValue": 3142
+  },
+  {
+    "playerName": "Jalen Coker",
+    "position": "WR",
+    "team": "CAR",
+    "age": 24.4,
+    "value": 3870,
+    "sfValue": 3140
+  },
+  {
+    "playerName": "Michael Penix Jr.",
+    "position": "QB",
+    "team": "ATL",
+    "age": 25.8,
+    "value": 3158,
+    "sfValue": 3131
+  },
+  {
+    "playerName": "Jalen McMillan",
+    "position": "WR",
+    "team": "TBB",
+    "age": 24.3,
+    "value": 3809,
+    "sfValue": 3095
+  },
+  {
+    "playerName": "Rashid Shaheed",
+    "position": "WR",
+    "team": "SEA",
+    "age": 27.5,
+    "value": 3696,
+    "sfValue": 3085
+  },
+  {
+    "playerName": "Jadarian Price",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 3885,
+    "sfValue": 3053
+  },
+  {
+    "playerName": "Khalil Shakir",
+    "position": "WR",
+    "team": "BUF",
+    "age": 26.1,
+    "value": 3855,
+    "sfValue": 3046
+  },
+  {
+    "playerName": "J.K. Dobbins",
+    "position": "RB",
+    "team": "DEN",
+    "age": 27.2,
+    "value": 3659,
+    "sfValue": 3033
+  },
+  {
+    "playerName": "Troy Franklin",
+    "position": "WR",
+    "team": "DEN",
+    "age": 23.1,
+    "value": 3746,
+    "sfValue": 3013
+  },
+  {
+    "playerName": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NEP",
+    "age": 28,
+    "value": 3713,
+    "sfValue": 3005
+  },
+  {
+    "playerName": "Mac Jones",
+    "position": "QB",
+    "team": "SFO",
+    "age": 27.5,
+    "value": 2227,
+    "sfValue": 2971
+  },
+  {
+    "playerName": "Kenneth Gainwell",
+    "position": "RB",
+    "team": "TBB",
+    "age": 27,
+    "value": 3692,
+    "sfValue": 2954
+  },
+  {
+    "playerName": "Ty Simpson",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 3109,
+    "sfValue": 2940
+  },
+  {
+    "playerName": "Kayshon Boutte",
+    "position": "WR",
+    "team": "NEP",
+    "age": 23.8,
+    "value": 3733,
+    "sfValue": 2910
+  },
+  {
+    "playerName": "Mason Taylor",
+    "position": "TE",
+    "team": "NYJ",
+    "age": 21.8,
+    "value": 3607,
+    "sfValue": 2894
+  },
+  {
+    "playerName": "J.J. McCarthy",
+    "position": "QB",
+    "team": "MIN",
+    "age": 23.2,
+    "value": 3090,
+    "sfValue": 2893
+  },
+  {
+    "playerName": "Chris Godwin",
+    "position": "WR",
+    "team": "TBB",
+    "age": 30,
+    "value": 3540,
+    "sfValue": 2884
+  },
+  {
+    "playerName": "Pat Bryant",
+    "position": "WR",
+    "team": "DEN",
+    "age": 23.3,
+    "value": 3623,
+    "sfValue": 2884
+  },
+  {
+    "playerName": "Woody Marks",
+    "position": "RB",
+    "team": "HOU",
+    "age": 25.2,
+    "value": 3612,
+    "sfValue": 2874
+  },
+  {
+    "playerName": "Jauan Jennings",
+    "position": "WR",
+    "team": "SFO",
+    "age": 28.7,
+    "value": 3519,
+    "sfValue": 2861
+  },
+  {
+    "playerName": "Jonathon Brooks",
+    "position": "RB",
+    "team": "CAR",
+    "age": 22.6,
+    "value": 3549,
+    "sfValue": 2847
+  },
+  {
+    "playerName": "Elic Ayomanor",
+    "position": "WR",
+    "team": "TEN",
+    "age": 22.8,
+    "value": 3581,
+    "sfValue": 2841
+  },
+  {
+    "playerName": "AJ Barner",
+    "position": "TE",
+    "team": "SEA",
+    "age": 23.9,
+    "value": 3481,
+    "sfValue": 2840
+  },
+  {
+    "playerName": "Jacoby Brissett",
+    "position": "QB",
+    "team": "ARI",
+    "age": 33.3,
+    "value": 1586,
+    "sfValue": 2834
+  },
+  {
+    "playerName": "Terrance Ferguson",
+    "position": "TE",
+    "team": "LAR",
+    "age": 23,
+    "value": 3481,
+    "sfValue": 2833
+  },
+  {
+    "playerName": "Tre Harris",
+    "position": "WR",
+    "team": "LAC",
+    "age": 24,
+    "value": 3530,
+    "sfValue": 2829
+  },
+  {
+    "playerName": "Jacory Croskey-Merritt",
+    "position": "RB",
+    "team": "WAS",
+    "age": 24.9,
+    "value": 3526,
+    "sfValue": 2824
+  },
+  {
+    "playerName": "Isaac TeSlaa",
+    "position": "WR",
+    "team": "DET",
+    "age": 24.1,
+    "value": 3506,
+    "sfValue": 2804
+  },
+  {
+    "playerName": "Jaylin Noel",
+    "position": "WR",
+    "team": "HOU",
+    "age": 23.5,
+    "value": 3504,
+    "sfValue": 2785
+  },
+  {
+    "playerName": "Chimere Dike",
+    "position": "WR",
+    "team": "TEN",
+    "age": 24.2,
+    "value": 3483,
+    "sfValue": 2781
+  },
+  {
+    "playerName": "T.J. Hockenson",
+    "position": "TE",
+    "team": "MIN",
+    "age": 28.7,
+    "value": 3370,
+    "sfValue": 2773
+  },
+  {
+    "playerName": "Mark Andrews",
+    "position": "TE",
+    "team": "BAL",
+    "age": 30.5,
+    "value": 3305,
+    "sfValue": 2759
+  },
+  {
+    "playerName": "Trey Benson",
+    "position": "RB",
+    "team": "ARI",
+    "age": 23.6,
+    "value": 3689,
+    "sfValue": 2758
+  },
+  {
+    "playerName": "Tory Horton",
+    "position": "WR",
+    "team": "SEA",
+    "age": 23.3,
+    "value": 3482,
+    "sfValue": 2751
+  },
+  {
+    "playerName": "Braelon Allen",
+    "position": "RB",
+    "team": "NYJ",
+    "age": 22.2,
+    "value": 3492,
+    "sfValue": 2747
+  },
+  {
+    "playerName": "Shedeur Sanders",
+    "position": "QB",
+    "team": "CLE",
+    "age": 24.1,
+    "value": 2223,
+    "sfValue": 2744
+  },
+  {
+    "playerName": "David Njoku",
+    "position": "TE",
+    "team": "FA",
+    "age": 29.7,
+    "value": 3356,
+    "sfValue": 2741
+  },
+  {
+    "playerName": "Jerry Jeudy",
+    "position": "WR",
+    "team": "CLE",
+    "age": 26.9,
+    "value": 3345,
+    "sfValue": 2739
+  },
+  {
+    "playerName": "Jonah Coleman",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 3619,
+    "sfValue": 2714
+  },
+  {
+    "playerName": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "age": 27.2,
+    "value": 3425,
+    "sfValue": 2711
+  },
+  {
+    "playerName": "Kyle Williams",
+    "position": "WR",
+    "team": "NEP",
+    "age": 23.3,
+    "value": 3403,
+    "sfValue": 2700
+  },
+  {
+    "playerName": "Tyjae Spears",
+    "position": "RB",
+    "team": "TEN",
+    "age": 24.8,
+    "value": 3411,
+    "sfValue": 2696
+  },
+  {
+    "playerName": "Chigoziem Okonkwo",
+    "position": "TE",
+    "team": "WAS",
+    "age": 26.5,
+    "value": 3203,
+    "sfValue": 2694
+  },
+  {
+    "playerName": "Tua Tagovailoa",
+    "position": "QB",
+    "team": "ATL",
+    "age": 28,
+    "value": 2321,
+    "sfValue": 2692
+  },
+  {
+    "playerName": "Dylan Sampson",
+    "position": "RB",
+    "team": "CLE",
+    "age": 21.5,
+    "value": 3373,
+    "sfValue": 2689
+  },
+  {
+    "playerName": "Adonai Mitchell",
+    "position": "WR",
+    "team": "NYJ",
+    "age": 23.4,
+    "value": 3302,
+    "sfValue": 2687
+  },
+  {
+    "playerName": "Jordan Mason",
+    "position": "RB",
+    "team": "MIN",
+    "age": 26.8,
+    "value": 3369,
+    "sfValue": 2679
+  },
+  {
+    "playerName": "Tony Pollard",
+    "position": "RB",
+    "team": "TEN",
+    "age": 28.9,
+    "value": 3330,
+    "sfValue": 2636
+  },
+  {
+    "playerName": "Brandon Aiyuk",
+    "position": "WR",
+    "team": "SFO",
+    "age": 28,
+    "value": 3302,
+    "sfValue": 2636
+  },
+  {
+    "playerName": "Dallas Goedert",
+    "position": "TE",
+    "team": "PHI",
+    "age": 31.2,
+    "value": 3220,
+    "sfValue": 2614
+  },
+  {
+    "playerName": "Anthony Richardson",
+    "position": "QB",
+    "team": "IND",
+    "age": 23.8,
+    "value": 2214,
+    "sfValue": 2587
+  },
+  {
+    "playerName": "Elijah Arroyo",
+    "position": "TE",
+    "team": "SEA",
+    "age": 22.9,
+    "value": 3257,
+    "sfValue": 2579
+  },
+  {
+    "playerName": "Ollie Gordon",
+    "position": "RB",
+    "team": "MIA",
+    "age": 22.2,
+    "value": 3268,
+    "sfValue": 2577
+  },
+  {
+    "playerName": "Tyrone Tracy",
+    "position": "RB",
+    "team": "NYG",
+    "age": 26.3,
+    "value": 3268,
+    "sfValue": 2569
+  },
+  {
+    "playerName": "Marvin Mims",
+    "position": "WR",
+    "team": "DEN",
+    "age": 24,
+    "value": 3259,
+    "sfValue": 2565
+  },
+  {
+    "playerName": "Eli Stowers",
+    "position": "TE",
+    "team": "FA",
+    "age": -1,
+    "value": 3222,
+    "sfValue": 2556
+  },
+  {
+    "playerName": "Keon Coleman",
+    "position": "WR",
+    "team": "BUF",
+    "age": 22.8,
+    "value": 3114,
+    "sfValue": 2548
+  },
+  {
+    "playerName": "Deebo Samuel",
+    "position": "WR",
+    "team": "WAS",
+    "age": 30.2,
+    "value": 3068,
+    "sfValue": 2534
+  },
+  {
+    "playerName": "Tank Dell",
+    "position": "WR",
+    "team": "HOU",
+    "age": 26.4,
+    "value": 3058,
+    "sfValue": 2525
+  },
+  {
+    "playerName": "Kaleb Johnson",
+    "position": "RB",
+    "team": "PIT",
+    "age": 22.6,
+    "value": 3206,
+    "sfValue": 2508
+  },
+  {
+    "playerName": "Jalen Milroe",
+    "position": "QB",
+    "team": "SEA",
+    "age": 23.2,
+    "value": 2413,
+    "sfValue": 2506
+  },
+  {
+    "playerName": "Tank Bigsby",
+    "position": "RB",
+    "team": "PHI",
+    "age": 24.5,
+    "value": 3041,
+    "sfValue": 2498
+  },
+  {
+    "playerName": "Sean Tucker",
+    "position": "RB",
+    "team": "TBB",
+    "age": 24.4,
+    "value": 3194,
+    "sfValue": 2493
+  },
+  {
+    "playerName": "Nicholas Singleton",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 3210,
+    "sfValue": 2492
+  },
+  {
+    "playerName": "Tre Tucker",
+    "position": "WR",
+    "team": "LVR",
+    "age": 25,
+    "value": 3103,
+    "sfValue": 2490
+  },
+  {
+    "playerName": "Kimani Vidal",
+    "position": "RB",
+    "team": "LAC",
+    "age": 24.6,
+    "value": 3176,
+    "sfValue": 2487
+  },
+  {
+    "playerName": "Cade Otton",
+    "position": "TE",
+    "team": "TBB",
+    "age": 26.9,
+    "value": 2882,
+    "sfValue": 2486
+  },
+  {
+    "playerName": "Gunnar Helm",
+    "position": "TE",
+    "team": "TEN",
+    "age": 23.5,
+    "value": 3005,
+    "sfValue": 2485
+  },
+  {
+    "playerName": "Elijah Sarratt",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 3103,
+    "sfValue": 2485
+  },
+  {
+    "playerName": "Keaton Mitchell",
+    "position": "RB",
+    "team": "LAC",
+    "age": 24.2,
+    "value": 3004,
+    "sfValue": 2457
+  },
+  {
+    "playerName": "Travis Kelce",
+    "position": "TE",
+    "team": "KCC",
+    "age": 36.4,
+    "value": 2873,
+    "sfValue": 2418
+  },
+  {
+    "playerName": "Juwan Johnson",
+    "position": "TE",
+    "team": "NOS",
+    "age": 29.5,
+    "value": 2908,
+    "sfValue": 2408
+  },
+  {
+    "playerName": "Jack Bech",
+    "position": "WR",
+    "team": "LVR",
+    "age": 23.2,
+    "value": 2999,
+    "sfValue": 2406
+  },
+  {
+    "playerName": "Theo Johnson",
+    "position": "TE",
+    "team": "NYG",
+    "age": 25,
+    "value": 2985,
+    "sfValue": 2395
+  },
+  {
+    "playerName": "Brian Robinson",
+    "position": "RB",
+    "team": "SFO",
+    "age": 27,
+    "value": 2855,
+    "sfValue": 2379
+  },
+  {
+    "playerName": "Isiah Pacheco",
+    "position": "RB",
+    "team": "DET",
+    "age": 27,
+    "value": 2871,
+    "sfValue": 2378
+  },
+  {
+    "playerName": "Hunter Henry",
+    "position": "TE",
+    "team": "NEP",
+    "age": 31.3,
+    "value": 2819,
+    "sfValue": 2375
+  },
+  {
+    "playerName": "Tez Johnson",
+    "position": "WR",
+    "team": "TBB",
+    "age": 23.8,
+    "value": 3013,
+    "sfValue": 2362
+  },
+  {
+    "playerName": "Devin Neal",
+    "position": "RB",
+    "team": "NOS",
+    "age": 22.6,
+    "value": 3021,
+    "sfValue": 2359
+  },
+  {
+    "playerName": "Michael Mayer",
+    "position": "TE",
+    "team": "LVR",
+    "age": 24.7,
+    "value": 2821,
+    "sfValue": 2347
+  },
+  {
+    "playerName": "Jaylen Wright",
+    "position": "RB",
+    "team": "MIA",
+    "age": 23,
+    "value": 2920,
+    "sfValue": 2336
+  },
+  {
+    "playerName": "Jake Tonges",
+    "position": "TE",
+    "team": "SFO",
+    "age": 26.7,
+    "value": 2713,
+    "sfValue": 2334
+  },
+  {
+    "playerName": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
+    "age": 29.7,
+    "value": 2718,
+    "sfValue": 2324
+  },
+  {
+    "playerName": "Isaiah Bond",
+    "position": "WR",
+    "team": "CLE",
+    "age": 22,
+    "value": 2903,
+    "sfValue": 2319
+  },
+  {
+    "playerName": "Dontayvion Wicks",
+    "position": "WR",
+    "team": "GBP",
+    "age": 24.8,
+    "value": 2842,
+    "sfValue": 2298
+  },
+  {
+    "playerName": "Stefon Diggs",
+    "position": "WR",
+    "team": "FA",
+    "age": 32.3,
+    "value": 2962,
+    "sfValue": 2297
+  },
+  {
+    "playerName": "Tyreek Hill",
+    "position": "WR",
+    "team": "FA",
+    "age": 32,
+    "value": 2746,
+    "sfValue": 2266
+  },
+  {
+    "playerName": "Mike Washington Jr.",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 2893,
+    "sfValue": 2259
+  },
+  {
+    "playerName": "Malik Washington",
+    "position": "WR",
+    "team": "MIA",
+    "age": 25.2,
+    "value": 2666,
+    "sfValue": 2258
+  },
+  {
+    "playerName": "Jalen Nailor",
+    "position": "WR",
+    "team": "LVR",
+    "age": 27,
+    "value": 2494,
+    "sfValue": 2224
+  },
+  {
+    "playerName": "Demario Douglas",
+    "position": "WR",
+    "team": "NEP",
+    "age": 25.3,
+    "value": 2702,
+    "sfValue": 2217
+  },
+  {
+    "playerName": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "age": 27.4,
+    "value": 2603,
+    "sfValue": 2214
+  },
+  {
+    "playerName": "Trinidad Chambliss",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 2398,
+    "sfValue": 2210
+  },
+  {
+    "playerName": "Zachariah Branch",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2882,
+    "sfValue": 2197
+  },
+  {
+    "playerName": "Emmett Johnson",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 2959,
+    "sfValue": 2192
+  },
+  {
+    "playerName": "Trevor Etienne",
+    "position": "RB",
+    "team": "CAR",
+    "age": 21.7,
+    "value": 2629,
+    "sfValue": 2186
+  },
+  {
+    "playerName": "Alvin Kamara",
+    "position": "RB",
+    "team": "NOS",
+    "age": 30.6,
+    "value": 2709,
+    "sfValue": 2177
+  },
+  {
+    "playerName": "Brashard Smith",
+    "position": "RB",
+    "team": "KCC",
+    "age": 22.9,
+    "value": 2763,
+    "sfValue": 2177
+  },
+  {
+    "playerName": "Cedric Tillman",
+    "position": "WR",
+    "team": "CLE",
+    "age": 25.9,
+    "value": 2684,
+    "sfValue": 2161
+  },
+  {
+    "playerName": "Dont'e Thornton",
+    "position": "WR",
+    "team": "LVR",
+    "age": 23.3,
+    "value": 2574,
+    "sfValue": 2147
+  },
+  {
+    "playerName": "Justin Fields",
+    "position": "QB",
+    "team": "NYJ",
+    "age": 27,
+    "value": 2267,
+    "sfValue": 2138
+  },
+  {
+    "playerName": "Will Howard",
+    "position": "QB",
+    "team": "PIT",
+    "age": 24.5,
+    "value": 1439,
+    "sfValue": 2121
+  },
+  {
+    "playerName": "Colby Parkinson",
+    "position": "TE",
+    "team": "LAR",
+    "age": 27.2,
+    "value": 2531,
+    "sfValue": 2119
+  },
+  {
+    "playerName": "Xavier Legette",
+    "position": "WR",
+    "team": "CAR",
+    "age": 25.1,
+    "value": 2651,
+    "sfValue": 2109
+  },
+  {
+    "playerName": "Ja'Tavion Sanders",
+    "position": "TE",
+    "team": "CAR",
+    "age": 23,
+    "value": 2571,
+    "sfValue": 2107
+  },
+  {
+    "playerName": "Quinn Ewers",
+    "position": "QB",
+    "team": "MIA",
+    "age": 22.8,
+    "value": 1495,
+    "sfValue": 2102
+  },
+  {
+    "playerName": "Rashod Bateman",
+    "position": "WR",
+    "team": "BAL",
+    "age": 26.3,
+    "value": 2591,
+    "sfValue": 2098
+  },
+  {
+    "playerName": "Emanuel Wilson",
+    "position": "RB",
+    "team": "SEA",
+    "age": 26.8,
+    "value": 2575,
+    "sfValue": 2097
+  },
+  {
+    "playerName": "James Conner",
+    "position": "RB",
+    "team": "ARI",
+    "age": 30.9,
+    "value": 2529,
+    "sfValue": 2096
+  },
+  {
+    "playerName": "Jaydon Blue",
+    "position": "RB",
+    "team": "DAL",
+    "age": 22.2,
+    "value": 2561,
+    "sfValue": 2086
+  },
+  {
+    "playerName": "Kendre Miller",
+    "position": "RB",
+    "team": "NOS",
+    "age": 23.8,
+    "value": 2733,
+    "sfValue": 2083
+  },
+  {
+    "playerName": "DJ Giddens",
+    "position": "RB",
+    "team": "IND",
+    "age": 22.6,
+    "value": 2491,
+    "sfValue": 2067
+  },
+  {
+    "playerName": "Cole Kmet",
+    "position": "TE",
+    "team": "CHI",
+    "age": 27,
+    "value": 2484,
+    "sfValue": 2057
+  },
+  {
+    "playerName": "Geno Smith",
+    "position": "QB",
+    "team": "NYJ",
+    "age": 35.4,
+    "value": 1399,
+    "sfValue": 2056
+  },
+  {
+    "playerName": "Chris Rodriguez",
+    "position": "RB",
+    "team": "JAC",
+    "age": 25.5,
+    "value": 2602,
+    "sfValue": 2053
+  },
+  {
+    "playerName": "Chris Brazzell II",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2812,
+    "sfValue": 2046
+  },
+  {
+    "playerName": "Garrett Nussmeier",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 1705,
+    "sfValue": 2044
+  },
+  {
+    "playerName": "LeQuint Allen",
+    "position": "RB",
+    "team": "JAC",
+    "age": 21.6,
+    "value": 2459,
+    "sfValue": 2033
+  },
+  {
+    "playerName": "Ben Sinnott",
+    "position": "TE",
+    "team": "WAS",
+    "age": 23.8,
+    "value": 2470,
+    "sfValue": 2021
+  },
+  {
+    "playerName": "Aaron Jones",
+    "position": "RB",
+    "team": "MIN",
+    "age": 31.3,
+    "value": 2431,
+    "sfValue": 2016
+  },
+  {
+    "playerName": "Malachi Fields",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2699,
+    "sfValue": 1982
+  },
+  {
+    "playerName": "Darnell Mooney",
+    "position": "WR",
+    "team": "NYG",
+    "age": 28.4,
+    "value": 2439,
+    "sfValue": 1981
+  },
+  {
+    "playerName": "Ray Davis",
+    "position": "RB",
+    "team": "BUF",
+    "age": 26.3,
+    "value": 2454,
+    "sfValue": 1973
+  },
+  {
+    "playerName": "Christian Kirk",
+    "position": "WR",
+    "team": "HOU",
+    "age": 29.3,
+    "value": 2327,
+    "sfValue": 1965
+  },
+  {
+    "playerName": "Darnell Washington",
+    "position": "TE",
+    "team": "PIT",
+    "age": 24.6,
+    "value": 2326,
+    "sfValue": 1962
+  },
+  {
+    "playerName": "Isaiah Davis",
+    "position": "RB",
+    "team": "NYJ",
+    "age": 24.1,
+    "value": 2492,
+    "sfValue": 1956
+  },
+  {
+    "playerName": "Jaylin Lane",
+    "position": "WR",
+    "team": "WAS",
+    "age": 23.9,
+    "value": 2440,
+    "sfValue": 1942
+  },
+  {
+    "playerName": "Najee Harris",
+    "position": "RB",
+    "team": "LAC",
+    "age": 28,
+    "value": 2333,
+    "sfValue": 1932
+  },
+  {
+    "playerName": "Luke Musgrave",
+    "position": "TE",
+    "team": "GBP",
+    "age": 25.5,
+    "value": 2259,
+    "sfValue": 1928
+  },
+  {
+    "playerName": "Chris Bell",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2642,
+    "sfValue": 1926
+  },
+  {
+    "playerName": "Kaytron Allen",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 2668,
+    "sfValue": 1902
+  },
+  {
+    "playerName": "Ryan Flournoy",
+    "position": "WR",
+    "team": "DAL",
+    "age": 26.4,
+    "value": 2370,
+    "sfValue": 1899
+  },
+  {
+    "playerName": "Jordan James",
+    "position": "RB",
+    "team": "SFO",
+    "age": 22,
+    "value": 2220,
+    "sfValue": 1877
+  },
+  {
+    "playerName": "Tyquan Thornton",
+    "position": "WR",
+    "team": "KCC",
+    "age": 25.6,
+    "value": 2190,
+    "sfValue": 1872
+  },
+  {
+    "playerName": "Xavier Hutchinson",
+    "position": "WR",
+    "team": "HOU",
+    "age": 25.8,
+    "value": 2239,
+    "sfValue": 1860
+  },
+  {
+    "playerName": "Ja'Kobi Lane",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2473,
+    "sfValue": 1849
+  },
+  {
+    "playerName": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
+    "age": 32.8,
+    "value": 2088,
+    "sfValue": 1844
+  },
+  {
+    "playerName": "Evan Engram",
+    "position": "TE",
+    "team": "DEN",
+    "age": 31.5,
+    "value": 2130,
+    "sfValue": 1838
+  },
+  {
+    "playerName": "Luke McCaffrey",
+    "position": "WR",
+    "team": "WAS",
+    "age": 25,
+    "value": 2225,
+    "sfValue": 1836
+  },
+  {
+    "playerName": "Jalen Royals",
+    "position": "WR",
+    "team": "KCC",
+    "age": 23.1,
+    "value": 2244,
+    "sfValue": 1836
+  },
+  {
+    "playerName": "Joe Milton",
+    "position": "QB",
+    "team": "DAL",
+    "age": 26,
+    "value": 1473,
+    "sfValue": 1832
+  },
+  {
+    "playerName": "Aaron Rodgers",
+    "position": "QB",
+    "team": "PIT",
+    "age": 42.3,
+    "value": 1457,
+    "sfValue": 1828
+  },
+  {
+    "playerName": "Germie Bernard",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2459,
+    "sfValue": 1822
+  },
+  {
+    "playerName": "John Metchie",
+    "position": "WR",
+    "team": "CAR",
+    "age": 25.7,
+    "value": 2184,
+    "sfValue": 1814
+  },
+  {
+    "playerName": "Spencer Rattler",
+    "position": "QB",
+    "team": "NOS",
+    "age": 25.5,
+    "value": 1305,
+    "sfValue": 1807
+  },
+  {
+    "playerName": "Kirk Cousins",
+    "position": "QB",
+    "team": "FA",
+    "age": 37.6,
+    "value": 951,
+    "sfValue": 1802
+  },
+  {
+    "playerName": "Riley Leonard",
+    "position": "QB",
+    "team": "IND",
+    "age": 23.5,
+    "value": 1085,
+    "sfValue": 1802
+  },
+  {
+    "playerName": "Keenan Allen",
+    "position": "WR",
+    "team": "LAC",
+    "age": 33.9,
+    "value": 2017,
+    "sfValue": 1769
+  },
+  {
+    "playerName": "Devaughn Vele",
+    "position": "WR",
+    "team": "NOS",
+    "age": 28.2,
+    "value": 2055,
+    "sfValue": 1749
+  },
+  {
+    "playerName": "MarShawn Lloyd",
+    "position": "RB",
+    "team": "GBP",
+    "age": 25.2,
+    "value": 2138,
+    "sfValue": 1746
+  },
+  {
+    "playerName": "Marquise Brown",
+    "position": "WR",
+    "team": "KCC",
+    "age": 28.8,
+    "value": 2108,
+    "sfValue": 1744
+  },
+  {
+    "playerName": "Roman Wilson",
+    "position": "WR",
+    "team": "PIT",
+    "age": 24.7,
+    "value": 2100,
+    "sfValue": 1743
+  },
+  {
+    "playerName": "Jarquez Hunter",
+    "position": "RB",
+    "team": "LAR",
+    "age": 23.2,
+    "value": 2117,
+    "sfValue": 1741
+  },
+  {
+    "playerName": "Calvin Ridley",
+    "position": "WR",
+    "team": "TEN",
+    "age": 31.2,
+    "value": 2034,
+    "sfValue": 1731
+  },
+  {
+    "playerName": "Noah Gray",
+    "position": "TE",
+    "team": "KCC",
+    "age": 26.9,
+    "value": 2013,
+    "sfValue": 1727
+  },
+  {
+    "playerName": "Will Shipley",
+    "position": "RB",
+    "team": "PHI",
+    "age": 23.5,
+    "value": 2041,
+    "sfValue": 1725
+  },
+  {
+    "playerName": "Andrei Iosivas",
+    "position": "WR",
+    "team": "CIN",
+    "age": 26.4,
+    "value": 2064,
+    "sfValue": 1721
+  },
+  {
+    "playerName": "KeAndre Lambert-Smith",
+    "position": "WR",
+    "team": "LAC",
+    "age": 24.4,
+    "value": 2016,
+    "sfValue": 1714
+  },
+  {
+    "playerName": "Jahan Dotson",
+    "position": "WR",
+    "team": "ATL",
+    "age": 26,
+    "value": 1989,
+    "sfValue": 1709
+  },
+  {
+    "playerName": "Dillon Gabriel",
+    "position": "QB",
+    "team": "CLE",
+    "age": 25.2,
+    "value": 1593,
+    "sfValue": 1707
+  },
+  {
+    "playerName": "Dawson Knox",
+    "position": "TE",
+    "team": "BUF",
+    "age": 29.3,
+    "value": 2067,
+    "sfValue": 1706
+  },
+  {
+    "playerName": "Audric Estime",
+    "position": "RB",
+    "team": "NOS",
+    "age": 22.5,
+    "value": 2075,
+    "sfValue": 1704
+  },
+  {
+    "playerName": "Tahj Brooks",
+    "position": "RB",
+    "team": "CIN",
+    "age": 23.8,
+    "value": 2098,
+    "sfValue": 1677
+  },
+  {
+    "playerName": "Isaac Guerendo",
+    "position": "RB",
+    "team": "SFO",
+    "age": 25.7,
+    "value": 1954,
+    "sfValue": 1674
+  },
+  {
+    "playerName": "Davis Mills",
+    "position": "QB",
+    "team": "HOU",
+    "age": 27.4,
+    "value": 258,
+    "sfValue": 1672
+  },
+  {
+    "playerName": "Jordan Whittington",
+    "position": "WR",
+    "team": "LAR",
+    "age": 25.4,
+    "value": 1997,
+    "sfValue": 1650
+  },
+  {
+    "playerName": "Savion Williams",
+    "position": "WR",
+    "team": "GBP",
+    "age": 24.3,
+    "value": 2045,
+    "sfValue": 1642
+  },
+  {
+    "playerName": "Calvin Austin III",
+    "position": "WR",
+    "team": "NYG",
+    "age": 27,
+    "value": 2019,
+    "sfValue": 1636
+  },
+  {
+    "playerName": "Ja'Lynn Polk",
+    "position": "WR",
+    "team": "NOS",
+    "age": 23.9,
+    "value": 1832,
+    "sfValue": 1632
+  },
+  {
+    "playerName": "Jimmy Horn",
+    "position": "WR",
+    "team": "CAR",
+    "age": 23.5,
+    "value": 1953,
+    "sfValue": 1599
+  },
+  {
+    "playerName": "Treylon Burks",
+    "position": "WR",
+    "team": "WAS",
+    "age": 26,
+    "value": 1885,
+    "sfValue": 1591
+  },
+  {
+    "playerName": "Joshua Palmer",
+    "position": "WR",
+    "team": "BUF",
+    "age": 26.5,
+    "value": 1877,
+    "sfValue": 1589
+  },
+  {
+    "playerName": "Darius Slayton",
+    "position": "WR",
+    "team": "NYG",
+    "age": 29.2,
+    "value": 1964,
+    "sfValue": 1586
+  },
+  {
+    "playerName": "Kendrick Bourne",
+    "position": "WR",
+    "team": "ARI",
+    "age": 30.6,
+    "value": 1837,
+    "sfValue": 1581
+  },
+  {
+    "playerName": "Daniel Bellinger",
+    "position": "TE",
+    "team": "TEN",
+    "age": 25.5,
+    "value": 1849,
+    "sfValue": 1579
+  },
+  {
+    "playerName": "Jameis Winston",
+    "position": "QB",
+    "team": "NYG",
+    "age": 32.2,
+    "value": 1118,
+    "sfValue": 1571
+  },
+  {
+    "playerName": "Jerome Ford",
+    "position": "RB",
+    "team": "WAS",
+    "age": 26.5,
+    "value": 1899,
+    "sfValue": 1566
+  },
+  {
+    "playerName": "Skyler Bell",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 2108,
+    "sfValue": 1538
+  },
+  {
+    "playerName": "Jaleel McLaughlin",
+    "position": "RB",
+    "team": "DEN",
+    "age": 25.5,
+    "value": 1881,
+    "sfValue": 1534
+  },
+  {
+    "playerName": "Raheim Sanders",
+    "position": "RB",
+    "team": "CLE",
+    "age": 23.8,
+    "value": 1780,
+    "sfValue": 1532
+  },
+  {
+    "playerName": "Efton Chism",
+    "position": "WR",
+    "team": "NEP",
+    "age": 24.4,
+    "value": 1814,
+    "sfValue": 1530
+  },
+  {
+    "playerName": "Noah Fant",
+    "position": "TE",
+    "team": "NOS",
+    "age": 28.3,
+    "value": 1786,
+    "sfValue": 1520
+  },
+  {
+    "playerName": "Tyson Bagent",
+    "position": "QB",
+    "team": "CHI",
+    "age": 25.8,
+    "value": 260,
+    "sfValue": 1516
+  },
+  {
+    "playerName": "Marcus Mariota",
+    "position": "QB",
+    "team": "WAS",
+    "age": 32.4,
+    "value": 1053,
+    "sfValue": 1510
+  },
+  {
+    "playerName": "Xavier Restrepo",
+    "position": "WR",
+    "team": "TEN",
+    "age": 23.9,
+    "value": 1806,
+    "sfValue": 1507
+  },
+  {
+    "playerName": "Devin Singletary",
+    "position": "RB",
+    "team": "NYG",
+    "age": 28.5,
+    "value": 1831,
+    "sfValue": 1506
+  },
+  {
+    "playerName": "Bam Knight",
+    "position": "RB",
+    "team": "ARI",
+    "age": 24.9,
+    "value": 1926,
+    "sfValue": 1504
+  },
+  {
+    "playerName": "Jonnu Smith",
+    "position": "TE",
+    "team": "FA",
+    "age": 30.6,
+    "value": 1833,
+    "sfValue": 1497
+  },
+  {
+    "playerName": "Konata Mumpfield",
+    "position": "WR",
+    "team": "LAR",
+    "age": 23.4,
+    "value": 1779,
+    "sfValue": 1470
+  },
+  {
+    "playerName": "Tutu Atwell",
+    "position": "WR",
+    "team": "MIA",
+    "age": 26.4,
+    "value": 1732,
+    "sfValue": 1463
+  },
+  {
+    "playerName": "Jalen Tolbert",
+    "position": "WR",
+    "team": "MIA",
+    "age": 27,
+    "value": 1784,
+    "sfValue": 1463
+  },
+  {
+    "playerName": "Devontez Walker",
+    "position": "WR",
+    "team": "BAL",
+    "age": 24.7,
+    "value": 1706,
+    "sfValue": 1446
+  },
+  {
+    "playerName": "Michael Carter",
+    "position": "RB",
+    "team": "ARI",
+    "age": 26.8,
+    "value": 1689,
+    "sfValue": 1441
+  },
+  {
+    "playerName": "Greg Dulcich",
+    "position": "TE",
+    "team": "MIA",
+    "age": 26,
+    "value": 1699,
+    "sfValue": 1439
+  },
+  {
+    "playerName": "Joe Mixon",
+    "position": "RB",
+    "team": "FA",
+    "age": 29.6,
+    "value": 1701,
+    "sfValue": 1438
+  },
+  {
+    "playerName": "Antonio Williams",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1937,
+    "sfValue": 1434
+  },
+  {
+    "playerName": "Malik Davis",
+    "position": "RB",
+    "team": "DAL",
+    "age": 27.3,
+    "value": 1672,
+    "sfValue": 1427
+  },
+  {
+    "playerName": "Tommy Tremble",
+    "position": "TE",
+    "team": "CAR",
+    "age": 25.8,
+    "value": 1764,
+    "sfValue": 1425
+  },
+  {
+    "playerName": "Max Klare",
+    "position": "TE",
+    "team": "FA",
+    "age": -1,
+    "value": 1988,
+    "sfValue": 1425
+  },
+  {
+    "playerName": "Roschon Johnson",
+    "position": "RB",
+    "team": "CHI",
+    "age": 25.1,
+    "value": 1674,
+    "sfValue": 1419
+  },
+  {
+    "playerName": "Cade Stover",
+    "position": "TE",
+    "team": "HOU",
+    "age": 25.8,
+    "value": 1649,
+    "sfValue": 1411
+  },
+  {
+    "playerName": "Michael Trigg",
+    "position": "TE",
+    "team": "FA",
+    "age": -1,
+    "value": 1861,
+    "sfValue": 1391
+  },
+  {
+    "playerName": "Mike Gesicki",
+    "position": "TE",
+    "team": "CIN",
+    "age": 30.4,
+    "value": 1669,
+    "sfValue": 1385
+  },
+  {
+    "playerName": "Dyami Brown",
+    "position": "WR",
+    "team": "WAS",
+    "age": 26.4,
+    "value": 1709,
+    "sfValue": 1382
+  },
+  {
+    "playerName": "Olamide Zaccheaus",
+    "position": "WR",
+    "team": "ATL",
+    "age": 28.6,
+    "value": 1684,
+    "sfValue": 1376
+  },
+  {
+    "playerName": "Will Levis",
+    "position": "QB",
+    "team": "TEN",
+    "age": 26.7,
+    "value": 521,
+    "sfValue": 1366
+  },
+  {
+    "playerName": "Justice Hill",
+    "position": "RB",
+    "team": "BAL",
+    "age": 28.3,
+    "value": 1617,
+    "sfValue": 1334
+  },
+  {
+    "playerName": "Tyler Higbee",
+    "position": "TE",
+    "team": "LAR",
+    "age": 33.2,
+    "value": 1487,
+    "sfValue": 1326
+  },
+  {
+    "playerName": "Kevin Coleman",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1774,
+    "sfValue": 1322
+  },
+  {
+    "playerName": "Ty Johnson",
+    "position": "RB",
+    "team": "BUF",
+    "age": 28.5,
+    "value": 1606,
+    "sfValue": 1316
+  },
+  {
+    "playerName": "Tanner McKee",
+    "position": "QB",
+    "team": "PHI",
+    "age": 25.9,
+    "value": 461,
+    "sfValue": 1309
+  },
+  {
+    "playerName": "Trey Lance",
+    "position": "QB",
+    "team": "LAC",
+    "age": 25.8,
+    "value": 834,
+    "sfValue": 1293
+  },
+  {
+    "playerName": "Greg Dortch",
+    "position": "WR",
+    "team": "ARI",
+    "age": 27.8,
+    "value": 1520,
+    "sfValue": 1291
+  },
+  {
+    "playerName": "Tai Felton",
+    "position": "WR",
+    "team": "MIN",
+    "age": 23,
+    "value": 1506,
+    "sfValue": 1291
+  },
+  {
+    "playerName": "Demond Claiborne",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 1701,
+    "sfValue": 1281
+  },
+  {
+    "playerName": "Jalin Hyatt",
+    "position": "WR",
+    "team": "NYG",
+    "age": 24.5,
+    "value": 1615,
+    "sfValue": 1276
+  },
+  {
+    "playerName": "Phil Mafah",
+    "position": "RB",
+    "team": "DAL",
+    "age": 23.4,
+    "value": 1507,
+    "sfValue": 1268
+  },
+  {
+    "playerName": "Trey Palmer",
+    "position": "WR",
+    "team": "NOS",
+    "age": 25,
+    "value": 1554,
+    "sfValue": 1257
+  },
+  {
+    "playerName": "Tyler Huntley",
+    "position": "QB",
+    "team": "BAL",
+    "age": 28.1,
+    "value": 613,
+    "sfValue": 1256
+  },
+  {
+    "playerName": "Tahj Washington",
+    "position": "WR",
+    "team": "MIA",
+    "age": 24.8,
+    "value": 1443,
+    "sfValue": 1255
+  },
+  {
+    "playerName": "Emari Demercado",
+    "position": "RB",
+    "team": "KCC",
+    "age": 27.2,
+    "value": 1602,
+    "sfValue": 1250
+  },
+  {
+    "playerName": "Mack Hollins",
+    "position": "WR",
+    "team": "NEP",
+    "age": 32.5,
+    "value": 1478,
+    "sfValue": 1246
+  },
+  {
+    "playerName": "Luke Schoonmaker",
+    "position": "TE",
+    "team": "DAL",
+    "age": 27.5,
+    "value": 1398,
+    "sfValue": 1242
+  },
+  {
+    "playerName": "KaVontae Turpin",
+    "position": "WR",
+    "team": "DAL",
+    "age": 29.6,
+    "value": 1472,
+    "sfValue": 1237
+  },
+  {
+    "playerName": "Malachi Corley",
+    "position": "WR",
+    "team": "CLE",
+    "age": 24,
+    "value": 1407,
+    "sfValue": 1221
+  },
+  {
+    "playerName": "Tyrell Shavers",
+    "position": "WR",
+    "team": "BUF",
+    "age": 26.6,
+    "value": 1499,
+    "sfValue": 1213
+  },
+  {
+    "playerName": "Rasheen Ali",
+    "position": "RB",
+    "team": "BAL",
+    "age": 25.1,
+    "value": 1465,
+    "sfValue": 1210
+  },
+  {
+    "playerName": "Erick All",
+    "position": "TE",
+    "team": "CIN",
+    "age": 25.5,
+    "value": 1473,
+    "sfValue": 1206
+  },
+  {
+    "playerName": "Kalel Mullings",
+    "position": "RB",
+    "team": "TEN",
+    "age": 23.4,
+    "value": 1480,
+    "sfValue": 1206
+  },
+  {
+    "playerName": "Damien Martinez",
+    "position": "RB",
+    "team": "GBP",
+    "age": 22.1,
+    "value": 1399,
+    "sfValue": 1195
+  },
+  {
+    "playerName": "George Holani",
+    "position": "RB",
+    "team": "SEA",
+    "age": 26.2,
+    "value": 1343,
+    "sfValue": 1189
+  },
+  {
+    "playerName": "Kareem Hunt",
+    "position": "RB",
+    "team": "KCC",
+    "age": 30.6,
+    "value": 1471,
+    "sfValue": 1184
+  },
+  {
+    "playerName": "Elijah Higgins",
+    "position": "TE",
+    "team": "ARI",
+    "age": 25.4,
+    "value": 1368,
+    "sfValue": 1180
+  },
+  {
+    "playerName": "Zach Wilson",
+    "position": "QB",
+    "team": "MIA",
+    "age": 26.6,
+    "value": 651,
+    "sfValue": 1179
+  },
+  {
+    "playerName": "Kenny Pickett",
+    "position": "QB",
+    "team": "CAR",
+    "age": 27.8,
+    "value": 683,
+    "sfValue": 1175
+  },
+  {
+    "playerName": "Elijah Moore",
+    "position": "WR",
+    "team": "DEN",
+    "age": 26,
+    "value": 1405,
+    "sfValue": 1174
+  },
+  {
+    "playerName": "Gardner Minshew",
+    "position": "QB",
+    "team": "ARI",
+    "age": 29.8,
+    "value": 380,
+    "sfValue": 1173
+  },
+  {
+    "playerName": "Kameron Johnson",
+    "position": "WR",
+    "team": "TBB",
+    "age": 24,
+    "value": 1434,
+    "sfValue": 1170
+  },
+  {
+    "playerName": "Darren Waller",
+    "position": "TE",
+    "team": "MIA",
+    "age": 33.5,
+    "value": 1381,
+    "sfValue": 1166
+  },
+  {
+    "playerName": "Ted Hurst",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1600,
+    "sfValue": 1149
+  },
+  {
+    "playerName": "Javon Baker",
+    "position": "WR",
+    "team": "SFO",
+    "age": 24.1,
+    "value": 1317,
+    "sfValue": 1143
+  },
+  {
+    "playerName": "Jacob Cowing",
+    "position": "WR",
+    "team": "SFO",
+    "age": 25.1,
+    "value": 1293,
+    "sfValue": 1139
+  },
+  {
+    "playerName": "Le'Veon Moss",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 1503,
+    "sfValue": 1132
+  },
+  {
+    "playerName": "Gabriel Davis",
+    "position": "WR",
+    "team": "BUF",
+    "age": 27,
+    "value": 1318,
+    "sfValue": 1130
+  },
+  {
+    "playerName": "Jam Miller",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 1349,
+    "sfValue": 1130
+  },
+  {
+    "playerName": "Mitchell Evans",
+    "position": "TE",
+    "team": "CAR",
+    "age": 23,
+    "value": 1257,
+    "sfValue": 1123
+  },
+  {
+    "playerName": "Tyler Goodson",
+    "position": "RB",
+    "team": "IND",
+    "age": 25.3,
+    "value": 1405,
+    "sfValue": 1119
+  },
+  {
+    "playerName": "Jordan Watkins",
+    "position": "WR",
+    "team": "SFO",
+    "age": 24.1,
+    "value": 1327,
+    "sfValue": 1116
+  },
+  {
+    "playerName": "Jake Bobo",
+    "position": "WR",
+    "team": "SEA",
+    "age": 27.6,
+    "value": 1273,
+    "sfValue": 1109
+  },
+  {
+    "playerName": "Jonathan Mingo",
+    "position": "WR",
+    "team": "DAL",
+    "age": 24.9,
+    "value": 1253,
+    "sfValue": 1108
+  },
+  {
+    "playerName": "Lil'Jordan Humphrey",
+    "position": "WR",
+    "team": "DEN",
+    "age": 27.9,
+    "value": 1295,
+    "sfValue": 1098
+  },
+  {
+    "playerName": "Seth McGowan",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 1488,
+    "sfValue": 1089
+  },
+  {
+    "playerName": "Davis Allen",
+    "position": "TE",
+    "team": "LAR",
+    "age": 25.1,
+    "value": 1318,
+    "sfValue": 1080
+  },
+  {
+    "playerName": "Donovan Edwards",
+    "position": "RB",
+    "team": "MIA",
+    "age": 23,
+    "value": 1258,
+    "sfValue": 1077
+  },
+  {
+    "playerName": "Sam Howell",
+    "position": "QB",
+    "team": "DAL",
+    "age": 25.5,
+    "value": 674,
+    "sfValue": 1076
+  },
+  {
+    "playerName": "Deion Burks",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1334,
+    "sfValue": 1073
+  },
+  {
+    "playerName": "Chris Brooks",
+    "position": "RB",
+    "team": "GBP",
+    "age": 26.2,
+    "value": 1291,
+    "sfValue": 1064
+  },
+  {
+    "playerName": "J'Mari Taylor",
+    "position": "RB",
+    "team": "FA",
+    "age": -1,
+    "value": 1294,
+    "sfValue": 1063
+  },
+  {
+    "playerName": "Joe Flacco",
+    "position": "QB",
+    "team": "CIN",
+    "age": 41.2,
+    "value": 1068,
+    "sfValue": 1049
+  },
+  {
+    "playerName": "Bo Melton",
+    "position": "WR",
+    "team": "GBP",
+    "age": 26.2,
+    "value": 1165,
+    "sfValue": 1048
+  },
+  {
+    "playerName": "CJ Daniels",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1418,
+    "sfValue": 1047
+  },
+  {
+    "playerName": "Dameon Pierce",
+    "position": "RB",
+    "team": "KCC",
+    "age": 26.1,
+    "value": 1244,
+    "sfValue": 1045
+  },
+  {
+    "playerName": "Jack Endries",
+    "position": "TE",
+    "team": "FA",
+    "age": -1,
+    "value": 1457,
+    "sfValue": 1041
+  },
+  {
+    "playerName": "Arian Smith",
+    "position": "WR",
+    "team": "NYJ",
+    "age": 24.4,
+    "value": 1231,
+    "sfValue": 1037
+  },
+  {
+    "playerName": "Tyler Badie",
+    "position": "RB",
+    "team": "DEN",
+    "age": 26.1,
+    "value": 1302,
+    "sfValue": 1034
+  },
+  {
+    "playerName": "Brevin Jordan",
+    "position": "TE",
+    "team": "HOU",
+    "age": 25.7,
+    "value": 1206,
+    "sfValue": 1030
+  },
+  {
+    "playerName": "Israel Abanikanda",
+    "position": "RB",
+    "team": "DAL",
+    "age": 23.4,
+    "value": 1168,
+    "sfValue": 1026
+  },
+  {
+    "playerName": "Sione Vaki",
+    "position": "RB",
+    "team": "DET",
+    "age": 24.6,
+    "value": 1114,
+    "sfValue": 1025
+  },
+  {
+    "playerName": "Zach Ertz",
+    "position": "TE",
+    "team": "WAS",
+    "age": 35.3,
+    "value": 1252,
+    "sfValue": 1012
+  },
+  {
+    "playerName": "Hassan Haskins",
+    "position": "RB",
+    "team": "LAC",
+    "age": 26.3,
+    "value": 1165,
+    "sfValue": 1009
+  },
+  {
+    "playerName": "Mason Tipton",
+    "position": "WR",
+    "team": "NOS",
+    "age": 25.5,
+    "value": 1176,
+    "sfValue": 1009
+  },
+  {
+    "playerName": "Cade Klubnik",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 1161,
+    "sfValue": 1001
+  },
+  {
+    "playerName": "Jared Wiley",
+    "position": "TE",
+    "team": "KCC",
+    "age": 25.4,
+    "value": 1101,
+    "sfValue": 1000
+  },
+  {
+    "playerName": "Brock Wright",
+    "position": "TE",
+    "team": "DET",
+    "age": 27.3,
+    "value": 1113,
+    "sfValue": 995
+  },
+  {
+    "playerName": "Skyy Moore",
+    "position": "WR",
+    "team": "GBP",
+    "age": 25.5,
+    "value": 1153,
+    "sfValue": 995
+  },
+  {
+    "playerName": "Isaiah Hodgins",
+    "position": "WR",
+    "team": "NYG",
+    "age": 27.4,
+    "value": 1150,
+    "sfValue": 993
+  },
+  {
+    "playerName": "Drew Lock",
+    "position": "QB",
+    "team": "SEA",
+    "age": 29.3,
+    "value": 401,
+    "sfValue": 989
+  },
+  {
+    "playerName": "Aidan O'Connell",
+    "position": "QB",
+    "team": "LVR",
+    "age": 27.5,
+    "value": 527,
+    "sfValue": 975
+  },
+  {
+    "playerName": "Deuce Vaughn",
+    "position": "RB",
+    "team": "DEN",
+    "age": 24.4,
+    "value": 1091,
+    "sfValue": 972
+  },
+  {
+    "playerName": "Nick Chubb",
+    "position": "RB",
+    "team": "HOU",
+    "age": 30.2,
+    "value": 1139,
+    "sfValue": 962
+  },
+  {
+    "playerName": "Xavier Gipson",
+    "position": "WR",
+    "team": "NYG",
+    "age": 25,
+    "value": 1045,
+    "sfValue": 953
+  },
+  {
+    "playerName": "Barion Brown",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 1246,
+    "sfValue": 946
+  },
+  {
+    "playerName": "Frank Gore Jr.",
+    "position": "RB",
+    "team": "BUF",
+    "age": 24,
+    "value": 1114,
+    "sfValue": 938
+  },
+  {
+    "playerName": "Tyler Scott",
+    "position": "WR",
+    "team": "LAR",
+    "age": 24.4,
+    "value": 1031,
+    "sfValue": 937
+  },
+  {
+    "playerName": "Jamari Thrash",
+    "position": "WR",
+    "team": "CLE",
+    "age": 25.2,
+    "value": 1072,
+    "sfValue": 937
+  },
+  {
+    "playerName": "Elijah Mitchell",
+    "position": "RB",
+    "team": "NEP",
+    "age": 27.9,
+    "value": 1034,
+    "sfValue": 934
+  },
+  {
+    "playerName": "Tyler Johnson",
+    "position": "WR",
+    "team": "NYJ",
+    "age": 27.6,
+    "value": 1120,
+    "sfValue": 932
+  },
+  {
+    "playerName": "Terrell Jennings",
+    "position": "RB",
+    "team": "NEP",
+    "age": 25,
+    "value": 1122,
+    "sfValue": 931
+  },
+  {
+    "playerName": "Jawhar Jordan",
+    "position": "RB",
+    "team": "HOU",
+    "age": 26.6,
+    "value": 967,
+    "sfValue": 930
+  },
+  {
+    "playerName": "Charlie Kolar",
+    "position": "TE",
+    "team": "LAC",
+    "age": 27.1,
+    "value": 970,
+    "sfValue": 925
+  },
+  {
+    "playerName": "Mason Rudolph",
+    "position": "QB",
+    "team": "PIT",
+    "age": 30.7,
+    "value": 405,
+    "sfValue": 920
+  },
+  {
+    "playerName": "Ty Chandler",
+    "position": "RB",
+    "team": "MIN",
+    "age": 27.8,
+    "value": 1013,
+    "sfValue": 915
+  },
+  {
+    "playerName": "Miles Sanders",
+    "position": "RB",
+    "team": "DAL",
+    "age": 28.9,
+    "value": 999,
+    "sfValue": 906
+  },
+  {
+    "playerName": "Zavier Scott",
+    "position": "RB",
+    "team": "MIN",
+    "age": 26.7,
+    "value": 974,
+    "sfValue": 905
+  },
+  {
+    "playerName": "Nick Westbrook-Ikhine",
+    "position": "WR",
+    "team": "FA",
+    "age": 29,
+    "value": 1061,
+    "sfValue": 902
+  },
+  {
+    "playerName": "Cam Akers",
+    "position": "RB",
+    "team": "SEA",
+    "age": 26.7,
+    "value": 1040,
+    "sfValue": 898
+  },
+  {
+    "playerName": "Samaje Perine",
+    "position": "RB",
+    "team": "CIN",
+    "age": 30.5,
+    "value": 1012,
+    "sfValue": 896
+  },
+  {
+    "playerName": "Jeremy McNichols",
+    "position": "RB",
+    "team": "WAS",
+    "age": 30.2,
+    "value": 1035,
+    "sfValue": 895
+  },
+  {
+    "playerName": "Demarcus Robinson",
+    "position": "WR",
+    "team": "SFO",
+    "age": 31.5,
+    "value": 1036,
+    "sfValue": 894
+  },
+  {
+    "playerName": "Grant Calcaterra",
+    "position": "TE",
+    "team": "PHI",
+    "age": 27.3,
+    "value": 999,
+    "sfValue": 891
+  },
+  {
+    "playerName": "JuJu Smith-Schuster",
+    "position": "WR",
+    "team": "KCC",
+    "age": 29.3,
+    "value": 1072,
+    "sfValue": 884
+  },
+  {
+    "playerName": "Bub Means",
+    "position": "WR",
+    "team": "NOS",
+    "age": 25.2,
+    "value": 1022,
+    "sfValue": 884
+  },
+  {
+    "playerName": "Jeremy Ruckert",
+    "position": "TE",
+    "team": "NYJ",
+    "age": 25.6,
+    "value": 1003,
+    "sfValue": 882
+  },
+  {
+    "playerName": "Antonio Gibson",
+    "position": "RB",
+    "team": "FA",
+    "age": 27.7,
+    "value": 975,
+    "sfValue": 860
+  },
+  {
+    "playerName": "Ainias Smith",
+    "position": "WR",
+    "team": "CAR",
+    "age": 24.8,
+    "value": 1007,
+    "sfValue": 857
+  },
+  {
+    "playerName": "Curtis Samuel",
+    "position": "WR",
+    "team": "FA",
+    "age": 29.6,
+    "value": 1030,
+    "sfValue": 850
+  },
+  {
+    "playerName": "DeAndre Hopkins",
+    "position": "WR",
+    "team": "BAL",
+    "age": 33.8,
+    "value": 958,
+    "sfValue": 845
+  },
+  {
+    "playerName": "Johnny Wilson",
+    "position": "WR",
+    "team": "PHI",
+    "age": 25,
+    "value": 934,
+    "sfValue": 844
+  },
+  {
+    "playerName": "Jake Browning",
+    "position": "QB",
+    "team": "TBB",
+    "age": 29.9,
+    "value": 775,
+    "sfValue": 839
+  },
+  {
+    "playerName": "Luke Altmyer",
+    "position": "QB",
+    "team": "FA",
+    "age": -1,
+    "value": 1071,
+    "sfValue": 839
+  },
+  {
+    "playerName": "Kendall Milton",
+    "position": "RB",
+    "team": "CIN",
+    "age": 24.1,
+    "value": 902,
+    "sfValue": 831
+  },
+  {
+    "playerName": "Brenden Rice",
+    "position": "WR",
+    "team": "LVR",
+    "age": 24,
+    "value": 958,
+    "sfValue": 813
+  },
+  {
+    "playerName": "Khalil Herbert",
+    "position": "RB",
+    "team": "NYJ",
+    "age": 27.9,
+    "value": 949,
+    "sfValue": 808
+  },
+  {
+    "playerName": "Julius Chestnut",
+    "position": "RB",
+    "team": "TEN",
+    "age": 25.4,
+    "value": 902,
+    "sfValue": 789
+  },
+  {
+    "playerName": "Alexander Mattison",
+    "position": "RB",
+    "team": "MIA",
+    "age": 27.7,
+    "value": 904,
+    "sfValue": 788
+  },
+  {
+    "playerName": "Zay Jones",
+    "position": "WR",
+    "team": "ARI",
+    "age": 31,
+    "value": 883,
+    "sfValue": 776
+  },
+  {
+    "playerName": "Zamir White",
+    "position": "RB",
+    "team": "LVR",
+    "age": 26.5,
+    "value": 922,
+    "sfValue": 771
+  },
+  {
+    "playerName": "Reggie Virgil",
+    "position": "WR",
+    "team": "FA",
+    "age": -1,
+    "value": 981,
+    "sfValue": 765
+  },
+  {
+    "playerName": "Tylan Wallace",
+    "position": "WR",
+    "team": "BAL",
+    "age": 26.8,
+    "value": 884,
+    "sfValue": 762
+  },
+  {
+    "playerName": "Will Dissly",
+    "position": "TE",
+    "team": "FA",
+    "age": 29.7,
+    "value": 857,
+    "sfValue": 755
+  },
+  {
+    "playerName": "Tyler Conklin",
+    "position": "TE",
+    "team": "DET",
+    "age": 30.6,
+    "value": 817,
+    "sfValue": 754
+  },
+  {
+    "playerName": "AJ Dillon",
+    "position": "RB",
+    "team": "PHI",
+    "age": 27.9,
+    "value": 899,
+    "sfValue": 752
+  },
+  {
+    "playerName": "Kenny McIntosh",
+    "position": "RB",
+    "team": "SEA",
+    "age": 26,
+    "value": 899,
+    "sfValue": 752
+  },
+  {
+    "playerName": "Mecole Hardman",
+    "position": "WR",
+    "team": "BUF",
+    "age": 28,
+    "value": 882,
+    "sfValue": 751
+  },
+  {
+    "playerName": "LaJohntay Wester",
+    "position": "WR",
+    "team": "BAL",
+    "age": 24,
+    "value": 880,
+    "sfValue": 748
+  },
+  {
+    "playerName": "Van Jefferson",
+    "position": "WR",
+    "team": "WAS",
+    "age": 29.6,
+    "value": 832,
+    "sfValue": 743
+  },
+  {
+    "playerName": "Noah Brown",
+    "position": "WR",
+    "team": "WAS",
+    "age": 30.2,
+    "value": 828,
+    "sfValue": 741
+  },
+  {
+    "playerName": "Max Brosmer",
+    "position": "QB",
+    "team": "MIN",
+    "age": 25,
+    "value": 49,
+    "sfValue": 740
+  },
+  {
+    "playerName": "Kyle McCord",
+    "position": "QB",
+    "team": "GBP",
+    "age": 23.5,
+    "value": 252,
+    "sfValue": 734
+  },
+  {
+    "playerName": "Josh Oliver",
+    "position": "TE",
+    "team": "MIN",
+    "age": 29,
+    "value": 803,
+    "sfValue": 718
+  },
+  {
+    "playerName": "Tyrod Taylor",
+    "position": "QB",
+    "team": "NYJ",
+    "age": 36.6,
+    "value": 236,
+    "sfValue": 706
+  },
+  {
+    "playerName": "Carson Wentz",
+    "position": "QB",
+    "team": "MIN",
+    "age": 33.2,
+    "value": 640,
+    "sfValue": 699
+  },
+  {
+    "playerName": "Malik Heath",
+    "position": "WR",
+    "team": "ATL",
+    "age": 26,
+    "value": 801,
+    "sfValue": 698
+  },
+  {
+    "playerName": "Jermaine Burton",
+    "position": "WR",
+    "team": "FA",
+    "age": 24.7,
+    "value": 857,
+    "sfValue": 689
+  },
+  {
+    "playerName": "Sterling Shepard",
+    "position": "WR",
+    "team": "TBB",
+    "age": 33.1,
+    "value": 877,
+    "sfValue": 688
+  }
+]

@@ -23,6 +23,7 @@
 import type { ConsensusData }  from "./consensus";
 import type { FormatContext }  from "./providers/types";
 import { isIdpPosition, POSITION_BASE_IMPORTANCE } from "../utils/positions";
+import { normalizePlayerName } from "../utils/normalize";
 
 /** --- Trade mode --- */
 export type TradeMode = "contender" | "balanced" | "rebuilder";
@@ -187,8 +188,17 @@ export function computePlayerValue(
   const age = player.age ?? 25;
 
   // ── 1. Base market value ─────────────────────────────────────────────────
+  // Primary lookup: Sleeper ID key  e.g. "sleeper:1234"
   const pid      = `sleeper:${player.sleeperId}`;
-  const mvRecord = consensus.marketValues.get(pid) ?? null;
+  let   mvRecord = consensus.marketValues.get(pid) ?? null;
+
+  // Secondary lookup: KTC name-based key  e.g. "ktc:bijan-robinson-rb"
+  // This bridges the gap when KTC data is loaded but Sleeper ID ≠ KTC key.
+  if (!mvRecord && player.name && pos) {
+    const ktcKey = `ktc:${normalizePlayerName(player.name)}-${pos.toLowerCase()}`;
+    mvRecord = consensus.marketValues.get(ktcKey) ?? null;
+    // (example: "Bijan Robinson" RB → "ktc:bijan-robinson-rb")
+  }
 
   let baseMarketValue: number;
   let formulaFallback: boolean;
@@ -206,7 +216,10 @@ export function computePlayerValue(
   }
 
   // ── 2. Consensus rank adjustment (20 % weight) ───────────────────────────
-  const dynRank  = consensus.dynastyRanks.get(pid)?.consensusRank;
+  // Try both pid keys for dynasty rank
+  const dynRank  = (consensus.dynastyRanks.get(pid) ??
+                    consensus.dynastyRanks.get(`ktc:${normalizePlayerName(player.name)}-${pos.toLowerCase()}`))
+                   ?.consensusRank;
   const rkAdj    = consensusAdjustment(dynRank);
 
   // When formula fallback is active, rank adjustment can partially substitute

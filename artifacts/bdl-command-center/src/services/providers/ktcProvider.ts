@@ -1,24 +1,23 @@
 /**
  * ktcProvider.ts — KTC market value provider.
  *
- * In production this hits the backend GET /api/ktc-values endpoint,
- * which serves data scraped by the server-side KTC scraper.
+ * Fetches from GET /api/ktc-values (backend, served via Vite proxy).
  * The frontend never calls KTC directly — all scraping stays server-side.
  *
- * Output shape:
- *   { playerName, position, team, age, value, sfValue }
- *   mapped to PlayerMarketValue with playerId = "sleeper:<id>" when
- *   available, else "ktc:<normalized-name>-<pos>".
+ * Response shape: { players: KtcApiRecord[], meta: { lastUpdated, stale, refreshing } }
  *
- * Do NOT put KTC page-scraping logic here.
- * Do NOT import IDP values here (IDP uses VORP from leagueContext.ts).
+ * playerId strategy:
+ *   Primary key:   "ktc:<normalized-name>-<pos>"
+ *   Secondary key: stored in a parallel map keyed by "<normalized-name>|<pos>"
+ *   → valuation.ts can look up by name+position when sleeper-ID lookup misses.
+ *
+ * IDP positions are excluded — IDP values come from the VORP engine only.
  */
 
 import { normalizePosition, normalizePlayerName } from "../../utils/normalize";
 import type { FormatContext, PlayerMarketValue, ProviderResult } from "./types";
 
-/** Shape returned by GET /api/ktc-values */
-interface KtcApiRecord {
+export interface KtcApiRecord {
   playerName: string;
   position:   string;
   team:       string;
@@ -27,31 +26,40 @@ interface KtcApiRecord {
   sfValue:    number;
 }
 
-/** Resolve the backend API URL via Vite proxy (/api/*) */
+interface KtcApiResponse {
+  players?:  KtcApiRecord[];
+  data?:     KtcApiRecord[];     // legacy shape support
+  meta?: {
+    lastUpdated: string | null;
+    stale:       boolean;
+    refreshing:  boolean;
+  };
+  error?: string;
+}
+
 function apiUrl(): string {
-  // Vite proxy forwards /api/* to the Express server.
-  // In production, set VITE_API_BASE to the deployed backend URL.
-  const base = (typeof import.meta !== "undefined" && (import.meta as any).env?.VITE_API_BASE) || "";
+  const base =
+    typeof import.meta !== "undefined"
+      ? ((import.meta as any).env?.VITE_API_BASE ?? "")
+      : "";
   return `${base}/api/ktc-values`;
 }
 
-function toPlayerId(raw: KtcApiRecord): string {
-  const name = normalizePlayerName(raw.playerName);
-  const pos  = normalizePosition(raw.position).toLowerCase();
-  return `ktc:${name}-${pos}`;
-}
+/** IDP positions — excluded from KTC feed; handled by VORP engine */
+const IDP_POSITIONS = new Set(["DL","LB","DB"]);
 
 function normaliseRecord(raw: KtcApiRecord, ctx: FormatContext): PlayerMarketValue | null {
   try {
-    const name  = raw.playerName?.trim();
-    const pos   = normalizePosition(raw.position ?? "");
+    const name = raw.playerName?.trim();
+    const pos  = normalizePosition(raw.position ?? "");
     if (!name || !pos) return null;
+    if (IDP_POSITIONS.has(pos)) return null;   // IDP → VORP only
 
     const baseValue = ctx.superflex && raw.sfValue > 0 ? raw.sfValue : raw.value;
     if (baseValue <= 0) return null;
 
     return {
-      playerId:    toPlayerId(raw),
+      playerId:    `ktc:${normalizePlayerName(name)}-${pos.toLowerCase()}`,
       name,
       position:    pos,
       team:        raw.team ?? "",
@@ -70,22 +78,22 @@ export async function getMarketPlayerValues(
   ctx: FormatContext
 ): Promise<ProviderResult<PlayerMarketValue>> {
   try {
-    const res = await fetch(apiUrl(), {
-      signal: AbortSignal.timeout(15_000),
-    });
+    const res = await fetch(apiUrl(), { signal: AbortSignal.timeout(15_000) });
 
     if (!res.ok) {
       return {
         data:   [],
         source: "ktc",
         loaded: false,
-        error:  `Backend returned HTTP ${res.status} — scrape may be pending`,
+        error:  `Backend returned HTTP ${res.status}`,
       };
     }
 
-    const json: { data?: KtcApiRecord[]; error?: string } = await res.json();
+    const json: KtcApiResponse = await res.json();
+    // Support both new shape (players) and legacy shape (data)
+    const records: KtcApiRecord[] = json.players ?? json.data ?? [];
 
-    if (!json.data || json.data.length === 0) {
+    if (records.length === 0) {
       return {
         data:   [],
         source: "ktc",
@@ -97,7 +105,7 @@ export async function getMarketPlayerValues(
     const players: PlayerMarketValue[] = [];
     const seen = new Set<string>();
 
-    for (const raw of json.data) {
+    for (const raw of records) {
       const item = normaliseRecord(raw, ctx);
       if (!item || seen.has(item.playerId)) continue;
       seen.add(item.playerId);

@@ -1,49 +1,42 @@
 /**
  * scheduler.ts
- * Runs the KTC scraper on startup if data is absent/stale/empty,
- * then every 24 h via node-cron.
+ *
+ * Manages the KTC scraper cron job.
+ * Uses the scrape lock from ktcCache.ts so scrapes never overlap.
+ * Runs every 6 hours.  Also triggers an immediate scrape on startup
+ * if cache is missing or empty.
  */
 
-import cron              from "node-cron";
-import { existsSync, statSync } from "fs";
-import path              from "path";
-import { fileURLToPath } from "url";
-import { runKtcScrape, readKtcValues } from "./ktcScraper.js";
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const OUT_FILE  = path.resolve(__dirname, "../../data/ktc_values.json");
-
-async function needsScrape(): Promise<boolean> {
-  if (!existsSync(OUT_FILE)) return true;
-  try {
-    const { mtimeMs } = statSync(OUT_FILE);
-    if ((Date.now() - mtimeMs) > 25 * 60 * 60 * 1000) return true; // > 25 h old
-    // Also scrape if file exists but has 0 records
-    const data = await readKtcValues();
-    return data.length === 0;
-  } catch {
-    return true;
-  }
-}
+import cron                  from "node-cron";
+import { initCacheTimestamp, scrapeWithLock, cacheExists } from "./ktcCache.js";
+import { readKtcValues }     from "./ktcScraper.js";
 
 export async function startScheduler(): Promise<void> {
-  if (await needsScrape()) {
-    console.log("[KTC] No valid cache — triggering initial scrape");
-    runKtcScrape().then(players => {
+  // Seed the in-memory timestamp from disk
+  initCacheTimestamp();
+
+  const empty = !cacheExists() || (await readKtcValues()).length === 0;
+
+  if (empty) {
+    console.log("[Scheduler] Cache missing or empty — triggering immediate scrape");
+    // Non-blocking: fire and log result
+    scrapeWithLock().then(players => {
       if (!players) {
-        console.warn("[KTC] Initial scrape failed — will retry at 03:00");
+        console.warn("[Scheduler] Startup scrape failed — API returns 503 until next attempt");
       }
-    });
+    }).catch(err => console.error("[Scheduler] Startup scrape error:", err));
   } else {
-    const data = await readKtcValues();
-    console.log(`[KTC] ${data.length} players loaded from cache`);
+    const players = await readKtcValues();
+    console.log(`[Scheduler] Cache OK — ${players.length} players loaded from disk`);
   }
 
-  // Daily at 03:00
-  cron.schedule("0 3 * * *", () => {
-    console.log("[KTC] Daily scrape triggered");
-    runKtcScrape();
+  // Run every 6 hours: 0:00, 6:00, 12:00, 18:00
+  cron.schedule("0 0,6,12,18 * * *", () => {
+    console.log("[Scheduler] 6-hour cron — triggering KTC scrape");
+    scrapeWithLock().catch(err =>
+      console.error("[Scheduler] Cron scrape error:", err)
+    );
   });
 
-  console.log("[Scheduler] KTC scraper scheduled (daily @ 03:00)");
+  console.log("[Scheduler] KTC scraper scheduled (every 6 h at :00)");
 }
