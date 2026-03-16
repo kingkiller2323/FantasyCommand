@@ -1294,6 +1294,7 @@ function LeagueApp({ leagueId, initialLeague, manualSettings, onDisconnect }: Le
           );
         })}
       </div>
+
     </div>
   );
 }
