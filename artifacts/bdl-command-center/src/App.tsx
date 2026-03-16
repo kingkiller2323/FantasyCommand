@@ -498,7 +498,7 @@ function LeagueApp({ leagueId, initialLeague, manualSettings, onDisconnect }: Le
   const valuationCtx = useCallback((): ValuationContext => ({
     consensus: consensus ?? {
       marketValues: new Map(), dynastyRanks: new Map(), rookieRanks: new Map(),
-      providerStatus: [], hasMarketData: false, hasRankData: false,
+      providerStatus: [], hasMarketData: false, hasIdpData: false, hasRankData: false,
     },
     format: formatCtx,
     mode:   tradeMode,
