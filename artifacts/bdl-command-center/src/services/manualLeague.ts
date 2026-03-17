@@ -21,10 +21,15 @@ import type { FormatContext }    from "./providers/types";
 /** Convert manual settings to FormatContext used by the valuation engine */
 export function manualSettingsToFormatContext(f: ManualLeagueForm): FormatContext {
   return {
-    superflex:    f.superflex,
-    tePremium:    f.tePremium,
-    idpEnabled:   f.idpEnabled,
-    leagueSize:   f.leagueSize,
-    starterCounts: f.starterCounts,
+    superflex:          f.superflex,
+    tePremium:          f.tePremium,
+    idpEnabled:         f.idpEnabled,
+    leagueSize:         f.leagueSize,
+    starterCounts:      f.starterCounts,
+    ppr:                1,                                // manual leagues default full-PPR
+    passTdPoints:       f.superflex ? 6 : 4,             // superflex leagues tend toward 6pt
+    benchSlots:         6,
+    flexPositions:      ["RB", "WR", "TE"],
+    superflexPositions: f.superflex ? ["QB", "RB", "WR", "TE"] : [],
   };
 }

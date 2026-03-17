@@ -313,14 +313,21 @@ export function sleeperPrimaryPosition(p: SleeperPlayer): string {
 }
 
 export function sleeperFormatContext(league: SleeperLeague, rosters: SleeperRoster[]) {
-  const rs = deriveRosterSettings(league);
-  const ss = deriveScoringSettings(league);
+  const rs  = deriveRosterSettings(league);
+  const ss  = deriveScoringSettings(league);
+  const raw = (ss.rawScoring ?? {}) as Record<string, number>;
   return {
-    superflex:    ss.superflex,
-    tePremium:    ss.tePremium,
-    idpEnabled:   ss.idpEnabled,
-    leagueSize:   rosters.length,
-    starterCounts: rs.starterCounts,
+    superflex:          ss.superflex,
+    tePremium:          ss.tePremium,
+    idpEnabled:         ss.idpEnabled,
+    leagueSize:         rosters.length,
+    starterCounts:      rs.starterCounts,
+    ppr:                ss.ppr,
+    passTdPoints:       raw["pass_td"] ?? 4,
+    benchSlots:         rs.benchSlots,
+    flexPositions:      rs.flexPositions,
+    superflexPositions: rs.superflexPositions,
+    idpScoring:         ss.idpScoring,
   };
 }
 

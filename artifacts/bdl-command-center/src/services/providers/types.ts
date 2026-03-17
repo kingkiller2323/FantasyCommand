@@ -82,11 +82,45 @@ export interface PlayerMetadata {
   status?: string;
 }
 
-/** Format context passed to providers for league-specific adjustments */
+/**
+ * Format / scoring context passed to providers and the valuation engine.
+ *
+ * Core fields (always present — set from basic league flags):
+ *   superflex, tePremium, idpEnabled, leagueSize, starterCounts
+ *
+ * Extended scoring fields (optional — populated when full ScoringSettings
+ * and RosterSettings are available, e.g. after Sleeper import).
+ * The valuation engine uses them for richer derivations when present
+ * and degrades gracefully to flag-based estimates when absent.
+ */
 export interface FormatContext {
-  superflex: boolean;
-  tePremium: boolean;
-  idpEnabled: boolean;
-  leagueSize: number;
+  // ─── Core flags (always required) ────────────────────────────────────────
+  superflex:    boolean;
+  tePremium:    boolean;
+  idpEnabled:   boolean;
+  leagueSize:   number;
   starterCounts?: Partial<Record<string, number>>;
+
+  // ─── Extended scoring (optional, from ScoringSettings) ───────────────────
+  /** PPR amount: 0 = standard, 0.5 = half-PPR, 1 = full PPR */
+  ppr?: number;
+  /** Passing TD point value (e.g. 4 or 6) — from rawScoring.pass_td */
+  passTdPoints?: number;
+
+  // ─── Extended roster structure (optional, from RosterSettings) ────────────
+  /** Total bench slots (for scarcity / replacement-rank calculation) */
+  benchSlots?: number;
+  /** Positions eligible for FLEX slot */
+  flexPositions?: string[];
+  /** Positions eligible for SUPER_FLEX slot */
+  superflexPositions?: string[];
+
+  // ─── IDP scoring detail (optional, when idpEnabled = true) ───────────────
+  idpScoring?: {
+    tacklePoints:  number;
+    sackPoints:    number;
+    intPoints:     number;
+    passDefPoints: number;
+    tdPoints:      number;
+  };
 }

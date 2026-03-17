@@ -233,16 +233,33 @@ export function calculateLeagueAdjustedValue(
 
 function ageCurve(age: number, pos: string): number {
   if (pos === "K" || pos === "DEF") return 1.0;
-  const shift = isIdpPosition(pos) ? 1.5 : 0;
-  const a = age - shift;
-  if (a <= 21) return 1.40;
-  if (a <= 22) return 1.28;
-  if (a <= 23) return 1.15;
-  if (a <= 25) return 1.00;
-  if (a <= 27) return 0.88;
-  if (a <= 29) return 0.72;
-  if (a <= 31) return 0.55;
-  return 0.35;
+  switch (pos) {
+    case "QB":
+      if (age <= 23) return 1.08; if (age <= 26) return 1.05;
+      if (age <= 30) return 1.00; if (age <= 33) return 0.94; return 0.86;
+    case "RB":
+      if (age <= 21) return 1.10; if (age <= 23) return 1.08;
+      if (age <= 25) return 1.00; if (age <= 26) return 0.93;
+      if (age <= 27) return 0.84; if (age <= 28) return 0.72; return 0.58;
+    case "WR":
+      if (age <= 22) return 1.10; if (age <= 24) return 1.07;
+      if (age <= 27) return 1.00; if (age <= 29) return 0.94;
+      if (age <= 31) return 0.86; return 0.75;
+    case "TE":
+      if (age <= 23) return 1.08; if (age <= 26) return 1.04;
+      if (age <= 29) return 1.00; if (age <= 31) return 0.93; return 0.84;
+    case "DL":
+      if (age <= 23) return 1.06; if (age <= 26) return 1.03;
+      if (age <= 29) return 1.00; if (age <= 31) return 0.93; return 0.84;
+    case "LB":
+      if (age <= 23) return 1.05; if (age <= 26) return 1.02;
+      if (age <= 29) return 1.00; if (age <= 31) return 0.93; return 0.82;
+    case "DB":
+      if (age <= 23) return 1.05; if (age <= 26) return 1.02;
+      if (age <= 29) return 1.00; if (age <= 31) return 0.93; return 0.85;
+    default:
+      if (age <= 24) return 1.05; if (age <= 28) return 1.00; return 0.88;
+  }
 }
 
 // ─── Context factory ──────────────────────────────────────────────────────────
@@ -289,11 +306,19 @@ export function buildLeagueContext(data: NormalizedLeagueData): LeagueContext {
 
 /** Convert LeagueContext to the FormatContext used by the valuation engine */
 export function leagueContextToFormatContext(ctx: LeagueContext): FormatContext {
+  const ss = ctx.scoringSettings;
+  const rs = ctx.rosterSettings;
   return {
-    superflex:    ctx.scoringSettings.superflex,
-    tePremium:    ctx.scoringSettings.tePremium,
-    idpEnabled:   ctx.scoringSettings.idpEnabled,
-    leagueSize:   ctx.leagueSize,
-    starterCounts: ctx.starterCounts,
+    superflex:          ss.superflex,
+    tePremium:          ss.tePremium,
+    idpEnabled:         ss.idpEnabled,
+    leagueSize:         ctx.leagueSize,
+    starterCounts:      ctx.starterCounts,
+    ppr:                ss.ppr,
+    passTdPoints:       (ss.rawScoring as Record<string, number>)?.["pass_td"] ?? undefined,
+    benchSlots:         rs.benchSlots,
+    flexPositions:      rs.flexPositions,
+    superflexPositions: rs.superflexPositions,
+    idpScoring:         ss.idpScoring,
   };
 }
