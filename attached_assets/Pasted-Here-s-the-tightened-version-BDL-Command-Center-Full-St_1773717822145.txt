@@ -1,0 +1,128 @@
+Here's the tightened version:
+
+---
+
+**BDL Command Center — Full Stabilization & Architecture Cleanup**
+
+Read the entire existing codebase before touching anything. Work from the current architecture. Do NOT rebuild from scratch. Do NOT redesign the visual style. Do NOT remove features.
+
+**Critical rule:** Run `pnpm run typecheck` before starting and after every part. Do not proceed to the next part if the build is broken.
+
+---
+
+**PART 1 — BACKEND STARTUP STABILITY**
+
+Specific issue: `ktcScraper.ts` and `ktcCache.ts` both use `path.dirname(fileURLToPath(import.meta.url))` to resolve data paths. This can break in the esbuild CJS bundle. Confirm it works in both dev (`tsx`) and production (CJS bundle), or replace with `process.cwd()` or an injected `__dirname` shim — whichever is safer for this esbuild config.
+
+Requirements:
+- Trace: `index.ts` → `app.ts` → `startScheduler()` → `initCacheTimestamp()` → data file reads
+- Confirm `PORT=8080` is set before `app.listen()` and no async operation before it can crash silently
+- Confirm `ktc_values.json` and `idp_seed.json` resolve correctly in both modes
+- Log the resolved data paths at startup
+- Keep the fix minimal — do not restructure the server
+
+Proof: server reaches `Server listening on port 8080` without crashing, data paths visible in logs.
+
+---
+
+**PART 2 — PLAYER IDENTITY RESOLUTION**
+
+Context: `valuation.ts` already has a working name-based secondary lookup using `ktc:{normalizePlayerName(name)}-{pos}` and `idp:{normalizePlayerName(name)}-{pos}`. The primary `sleeper:{id}` lookup always misses because no bridge exists. Fix this by building the bridge — not by changing the lookup logic.
+
+Requirements:
+- Add `src/services/playerIdentityRegistry.ts` in the frontend app
+- After both Sleeper players and consensus data are loaded, build a supplemental map: match each Sleeper player's normalized name + position against existing `ktc:` and `idp:` keys in `consensus.marketValues`
+- Inject matched entries back into `consensus.marketValues` as `sleeper:{id}` keys so primary lookups succeed
+- Use only `normalizePlayerName` and `normalizePosition` from `utils/normalize.ts` — no new normalization functions
+- Do NOT change `valuation.ts` lookup logic
+- Do NOT change existing key formats
+- Handle: duplicate IDs, no KTC match, no IDP seed match
+
+Proof: before/after count of formula fallbacks; 5 example players now resolving via `sleeper:{id}`.
+
+---
+
+**PART 3 — OPENAPI / CLIENT SYNC**
+
+Update `lib/api-spec/openapi.yaml` to include all implemented backend routes:
+- `GET /healthz` — keep as-is
+- `GET /ktc-values` — `{ players: KtcPlayer[], meta: { lastUpdated: string|null, stale: boolean, refreshing: boolean }, error?: string }`
+- `GET /ktc-coverage` — coverage report shape from `ktcCoverage.ts`
+- `GET /idp-rankings` — `{ players: IdpPlayer[], meta: { source: string, count: number, lastLoaded: string|null }, error?: string }`
+- `GET /idp-coverage` — coverage report shape from `idpRankings.ts`
+
+After updating YAML, attempt `pnpm --filter @workspace/api-spec run codegen` to regenerate `api-zod` and `api-client-react`. If codegen fails, document why and leave the YAML in place — do not corrupt existing generated files.
+
+Proof: YAML diff shown; codegen success or failure documented.
+
+---
+
+**PART 4 — APP.TSX REFACTOR (CONSERVATIVE)**
+
+Hard constraints:
+- Do NOT change any `useState`, `useEffect`, or `useCallback` logic
+- Do NOT change prop shapes or visual output
+- Move code as-is — no rewrites, no logic improvements during this pass
+- Top-level state in `LeagueApp` stays in `LeagueApp` or a dedicated context
+
+Extract these components to their own files:
+- `LeagueEntryScreen` → `src/features/league-import/LeagueEntryScreen.tsx`
+- `ManualSetupScreen` → `src/features/manual-league/ManualSetupScreen.tsx`
+- `RosterTab` → `src/features/roster/RosterTab.tsx`
+- `StandingsTab` → `src/features/standings/StandingsTab.tsx`
+- `TradeCalcTab` → `src/features/trade-calculator/TradeCalcTab.tsx`
+- `FreeAgencyTab` → `src/features/free-agency/FreeAgencyTab.tsx`
+- `NewsTab` → `src/features/news/NewsTab.tsx`
+- `DraftBoardTab` → `src/features/draft/DraftBoardTab.tsx`
+- `MatchupsTab` → `src/features/matchups/MatchupsTab.tsx`
+- `TransactionsTab` → `src/features/transactions/TransactionsTab.tsx`
+- Shared primitives (`PosTag`, `InjuryBadge`, `Card`, `SectionHeader`, `FallbackTag`, `ProviderBanner`) → `src/components/ui/shared.tsx`
+
+`App.tsx` after refactor contains only: root `App`, `LeagueApp` state + effects, tab dispatch block, header and bottom nav.
+
+One behavioral addition only: add `myRosterId` stored in localStorage keyed by `league:{leagueId}:myRosterId`. Add a small "👑 Set as my team" button on each team's roster card. This is the only new behavior permitted in this part.
+
+Proof: App.tsx line count before and after; confirm all tabs still render.
+
+---
+
+**PART 5 — CONFIG AND WORKSPACE CLEANUP**
+
+- Search for any import of `dataSources (copy).ts`. If none exist, delete it. If any do, redirect to `dataSources.ts` first then delete.
+- Confirm `artifacts/mockup-sandbox` is excluded from root `tsconfig.json` project references and does not affect `pnpm run typecheck`. If it does, remove it from references — do NOT delete the sandbox itself.
+
+Proof: copy file gone; typecheck passes.
+
+---
+
+**PART 6 — PLATFORM SUPPORT HONESTY**
+
+- Review `espn.ts`, `yahoo.ts`, and `nfl.ts` adapters. If incomplete, set their `status` field to `"planned"` — the `PlatformAdapter` interface already has this field.
+- Confirm the "MORE PLATFORMS COMING SOON" UI in `LeagueEntryScreen` matches adapter status values.
+- Do NOT fake live functionality. Sleeper remains the only `status: "working"` adapter.
+
+Proof: each non-Sleeper adapter's status field before and after.
+
+---
+
+**PART 7 — QUALITY PASS**
+
+- Remove dead imports only in files already touched in Parts 1–6
+- All new files must be fully TypeScript-typed — no new `any` unless already present in the original
+- No new dependencies unless genuinely required — justify explicitly if added
+- Do not touch files outside the scope above
+
+---
+
+**FINAL DELIVERABLES**
+
+1. Full list of files changed with one-line description
+2. Structural issues fixed
+3. What remains intentionally incomplete and why
+4. `pnpm run typecheck` output — must be clean
+5. Proof backend reaches `Server listening on port 8080`
+6. App.tsx line count before and after
+7. Player ID resolution improvement stats
+8. OpenAPI codegen succeeded or failed
+
+If any part cannot be completed safely without risking a regression, STOP that part, document exactly why, and move on. Do not ship broken code to unblock a metric.
